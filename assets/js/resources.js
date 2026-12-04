@@ -1250,6 +1250,200 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  // ==========================================================================
+  // Class 9: In-Page Ganita Manjari Solutions View Switcher (Google Drive)
+  // ==========================================================================
+  const class9SolutionsSection = document.getElementById('class9SolutionsSection');
+  const btnBackFromSolutionsToClass9Overview = document.getElementById('btnBackFromSolutionsToClass9Overview');
+  const crumbClass9HomeFromSolutions = document.getElementById('crumbClass9HomeFromSolutions');
+  let isClass9SolutionsOpen = false;
+
+  const CLASS_9_GANITA_MANJARI_SOLUTIONS = [
+    { ch: 1, title: 'Orienting Yourself: The Use of Coordinates', fileId: '1IuWguEZZ-Gar-KfZckpwEdrzj5fCPjn7', size: '566 KB' },
+    { ch: 2, title: 'Introduction to Linear Polynomials', fileId: '1baAI0Ht5qEKtczrVu39WxjXmJgodBgJi', size: '585 KB' },
+    { ch: 3, title: 'The World of Numbers', fileId: '1gLx1mFjoC3JlJMVJVYUgdfNO9QBesDdK', size: '603 KB' },
+    { ch: 4, title: 'Exploring Algebraic Identities', fileId: '1A40wKyB4n3B1GLAUY3a1nvu1kAYyy9J6', size: '553 KB' },
+    { ch: 5, title: "I'm Up and Down, and Round and Round (Circles)", fileId: '1eZ0JQpiCYukIPq0pIQtlM9l4az8ixjNo', size: '648 KB' },
+    { ch: 6, title: 'Measuring Space: Perimeter and Area', fileId: '1EEp5L5ddVvOEfwXj8kdaNP6afpHHfxRc', size: '638 KB' },
+    { ch: 7, title: 'The Mathematics of Maybe: Introduction to Probability', fileId: '11YD1d9QkAoa3kvIweKll4SCCvXgYb3eH', size: '583 KB' },
+    { ch: 8, title: 'Predicting What Comes Next: Exploring Sequences', fileId: '1PjGLAWONwFo8fOzwum6T-1hL5uCQD881', size: '664 KB' },
+    { ch: 9, title: 'Propositions and Converses', fileId: '1WbMqBZCMLQsyzv6XIGzxHx6eNC5baftg', size: '528 KB' },
+    { ch: 10, title: 'How Quantities Combine: Understanding Data', fileId: '1koqI8A7IsLDbd9xYyM92MRTO2kQg8cCB', size: '2.7 MB' },
+    { ch: 11, title: 'The World of Algorithms', fileId: '1rvqTKTLh9cMKor5S0h_Hk_9nxbgmdz0J', size: '574 KB' },
+    { ch: 12, title: 'Quadrilaterals', fileId: '1j6W6kEmG1mNqqCiMHO8gg1nAgnGuap6k', size: '739 KB' },
+    { ch: 13, title: 'Two Variables, One Line', fileId: '1yjpU0cbyoWnzlmSKVleN9YSjx1lJa_mI', size: '929 KB' },
+    { ch: 14, title: 'Math of Space: Surface Area and Volume', fileId: '1cZZC_DZ0PfGKm9OGCxf-T5OMf7TO543C', size: '708 KB' }
+  ];
+
+  function renderClass9SolutionsGrid() {
+    const grid = document.getElementById('class9SolutionsGrid');
+    const countEl = document.getElementById('class9SolutionsCountText');
+    if (!grid) return;
+
+    const availableCount = CLASS_9_GANITA_MANJARI_SOLUTIONS.filter(item => item.fileId).length;
+    if (countEl) {
+      countEl.innerHTML = `Available Documents: <strong>${availableCount}</strong> PDF${availableCount !== 1 ? 's' : ''} (${CLASS_9_GANITA_MANJARI_SOLUTIONS.length} Chapters)`;
+    }
+
+    const currentViewMode = localStorage.getItem('mm_view_mode') || 'extra-large';
+    grid.className = `resources-grid chapter-tests-grid view-${currentViewMode}`;
+
+    const toolbar = document.getElementById('class9SolutionsToolbar');
+    if (toolbar) {
+      toolbar.querySelectorAll('.view-mode-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.viewMode === currentViewMode);
+      });
+    }
+
+    grid.innerHTML = CLASS_9_GANITA_MANJARI_SOLUTIONS.map(item => {
+      const chPad = String(item.ch).padStart(2, '0');
+      const code = `CH-${chPad}-SOL`;
+      const fullTitle = `Chapter ${item.ch} — ${item.title}`;
+      if (!item.fileId) {
+        return `
+          <div class="resource-card chapter-paper-card upcoming-card" style="opacity: 0.75;">
+            <div>
+              <div class="resource-meta">
+                <span class="resource-code">${code}</span>
+                <span class="resource-badge badge-standard">Ganita Manjari Solution</span>
+              </div>
+              <h3 class="resource-title">${fullTitle}</h3>
+            </div>
+            <div class="resource-footer">
+              <span class="resource-stats">Coming Soon</span>
+              <span class="resource-badge badge-upcoming">Uploading Soon</span>
+            </div>
+          </div>
+        `;
+      }
+      const viewUrl = `https://drive.google.com/file/d/${item.fileId}/view`;
+      const downloadUrl = `https://drive.google.com/uc?export=download&id=${item.fileId}`;
+      return `
+        <div class="resource-card chapter-paper-card">
+          <div>
+            <div class="resource-meta">
+              <span class="resource-code">${code}</span>
+              <span class="resource-badge badge-standard">Ganita Manjari Solution</span>
+            </div>
+            <h3 class="resource-title">${fullTitle}</h3>
+          </div>
+          <div class="resource-footer">
+            <span class="resource-stats">${item.size}</span>
+            <div class="pdf-toggle-box">
+              <a href="${viewUrl}" target="_blank" rel="noopener noreferrer" class="pdf-toggle-btn btn-view" title="View PDF in Google Drive">View PDF</a>
+              <span class="pdf-toggle-divider"></span>
+              <a href="${downloadUrl}" target="_blank" rel="noopener noreferrer" class="pdf-toggle-btn btn-download" title="Download PDF from Google Drive">Download</a>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  function openClass9Solutions(pushHistory = true) {
+    const class9Overview = document.getElementById('class9OverviewSection');
+    const class9Solutions = document.getElementById('class9SolutionsSection');
+    const class9Chapters = document.getElementById('class9ChaptersSection');
+    const class9Title = document.getElementById('class9PageTitle');
+    if (!class9Overview || !class9Solutions) return;
+
+    if (typeof currentActiveChapterFolder !== 'undefined' && currentActiveChapterFolder && typeof closeChapterTestsView === 'function') {
+      closeChapterTestsView(false);
+    }
+    if (isClassChaptersGridOpen) {
+      closeClassChaptersGrid(false);
+    }
+
+    isClass9SolutionsOpen = true;
+    class9Overview.style.display = 'none';
+    if (class9Chapters) class9Chapters.style.display = 'none';
+    class9Solutions.style.display = 'block';
+
+    if (class9Title) {
+      class9Title.textContent = 'Class 9 Mathematics (Ganita Manjari Solutions)';
+    }
+
+    renderClass9SolutionsGrid();
+
+    if (pushHistory) {
+      try {
+        history.pushState({ view: 'class9-solutions' }, '', '#solutions');
+      } catch (e) {}
+    }
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function closeClass9Solutions(pushHistory = true) {
+    const class9Overview = document.getElementById('class9OverviewSection');
+    const class9Solutions = document.getElementById('class9SolutionsSection');
+    const class9Title = document.getElementById('class9PageTitle');
+    if (!class9Overview || !class9Solutions) return;
+
+    isClass9SolutionsOpen = false;
+    class9Solutions.style.display = 'none';
+    class9Overview.style.display = 'block';
+
+    if (class9Title) {
+      class9Title.textContent = 'Class 9 Mathematics';
+    }
+
+    if (pushHistory) {
+      try {
+        history.pushState({ view: 'overview' }, '', window.location.pathname);
+      } catch (e) {}
+    }
+
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  if (btnBackFromSolutionsToClass9Overview) {
+    btnBackFromSolutionsToClass9Overview.addEventListener('click', (e) => {
+      e.preventDefault();
+      closeClass9Solutions();
+    });
+  }
+
+  if (crumbClass9HomeFromSolutions) {
+    crumbClass9HomeFromSolutions.addEventListener('click', (e) => {
+      e.preventDefault();
+      closeClass9Solutions();
+    });
+  }
+
+  const class9SolutionsToolbar = document.getElementById('class9SolutionsToolbar');
+  if (class9SolutionsToolbar) {
+    class9SolutionsToolbar.querySelectorAll('.view-mode-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const mode = btn.dataset.viewMode;
+        const grid = document.getElementById('class9SolutionsGrid');
+        if (grid) {
+          grid.className = `resources-grid chapter-tests-grid view-${mode}`;
+          localStorage.setItem('mm_view_mode', mode);
+          class9SolutionsToolbar.querySelectorAll('.view-mode-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+        }
+      });
+    });
+  }
+
+  const cardOpenClass9Solutions = document.getElementById('cardOpenClass9Solutions');
+  const btnOpenClass9Solutions = document.getElementById('btnOpenClass9Solutions');
+  if (cardOpenClass9Solutions) {
+    cardOpenClass9Solutions.addEventListener('click', (e) => {
+      if (e.target.closest('a')) return;
+      e.preventDefault();
+      openClass9Solutions(true);
+    });
+  }
+  if (btnOpenClass9Solutions) {
+    btnOpenClass9Solutions.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      openClass9Solutions(true);
+    });
+  }
+
   function updateSamplePaperBadgeCounts(catalog) {
     if (!catalog) return;
     ['cardSampleOfficial', 'cardSamplePractice'].forEach(cardId => {
@@ -1295,8 +1489,17 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    // 3. Class 8 Solutions trigger (Class 8 Overview card)
-    const solutionsTrigger = e.target.closest('#btnOpenClass8Solutions, #cardOpenClass8Solutions, .btn-open-class8-solutions, .has-solutions-drilldown');
+    // 3. Class 9 Solutions trigger (Class 9 Overview card)
+    const class9SolutionsTrigger = e.target.closest('#btnOpenClass9Solutions, #cardOpenClass9Solutions, .btn-open-class9-solutions');
+    if (class9SolutionsTrigger) {
+      e.preventDefault();
+      e.stopPropagation();
+      openClass9Solutions();
+      return;
+    }
+
+    // 4. Class 8 Solutions trigger (Class 8 Overview card)
+    const solutionsTrigger = e.target.closest('#btnOpenClass8Solutions, #cardOpenClass8Solutions, .btn-open-class8-solutions');
     if (solutionsTrigger) {
       e.preventDefault();
       e.stopPropagation();
@@ -1330,18 +1533,25 @@ document.addEventListener('DOMContentLoaded', () => {
       openClass10SamplePapers(false);
     } else if (isClass10SamplePapersOpen && !hash.startsWith('sample-papers')) {
       closeClass10SamplePapers(false);
-    } else if (hash === 'solutions') {
+    } else if (hash === 'solutions' && class8SolutionsSection) {
       if (isClassChaptersGridOpen) closeClassChaptersGrid(false);
       openClass8Solutions(false);
     } else if (isClass8SolutionsOpen && hash !== 'solutions') {
       closeClass8Solutions(false);
+    } else if (hash === 'solutions' && class9SolutionsSection) {
+      if (isClassChaptersGridOpen) closeClassChaptersGrid(false);
+      openClass9Solutions(false);
+    } else if (isClass9SolutionsOpen && hash !== 'solutions') {
+      closeClass9Solutions(false);
     } else if (hash === 'chapters') {
       if (isClass10SamplePapersOpen) closeClass10SamplePapers(false);
       if (isClass8SolutionsOpen) closeClass8Solutions(false);
+      if (isClass9SolutionsOpen) closeClass9Solutions(false);
       openClassChaptersGrid(false);
     } else if (hash.startsWith('ch-')) {
       if (isClass10SamplePapersOpen) closeClass10SamplePapers(false);
       if (isClass8SolutionsOpen) closeClass8Solutions(false);
+      if (isClass9SolutionsOpen) closeClass9Solutions(false);
       openClassChaptersGrid(false);
     } else if (isClassChaptersGridOpen && hash !== 'chapters' && !hash.startsWith('ch-') && hash !== 'formulas' && !hash.startsWith('sample-papers') && hash !== 'solutions') {
       closeClassChaptersGrid(false);
@@ -2457,6 +2667,8 @@ document.addEventListener('DOMContentLoaded', () => {
         closeInpageDirectory();
       } else if (typeof isClass8SolutionsOpen !== 'undefined' && isClass8SolutionsOpen) {
         closeClass8Solutions();
+      } else if (typeof isClass9SolutionsOpen !== 'undefined' && isClass9SolutionsOpen) {
+        closeClass9Solutions();
       }
     }
   });
@@ -2568,6 +2780,18 @@ document.addEventListener('DOMContentLoaded', () => {
         const hash = window.location.hash.replace('#', '').trim();
         if (hash !== 'solutions') {
           closeClass8Solutions(false);
+        }
+      }
+    }
+
+    // 6. Class 9 In-Page Solutions popstate
+    if (class9SolutionsSection) {
+      if (e.state && e.state.view === 'class9-solutions') {
+        openClass9Solutions(false);
+      } else if (isClass9SolutionsOpen && (!e.state || e.state.view !== 'class9-solutions')) {
+        const hash = window.location.hash.replace('#', '').trim();
+        if (hash !== 'solutions') {
+          closeClass9Solutions(false);
         }
       }
     }

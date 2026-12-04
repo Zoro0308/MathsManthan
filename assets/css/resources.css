@@ -2662,6 +2662,20 @@ body.matrix-theme .view-mode-btn.active,
     font-size: 0.88rem;
     min-height: 42px;
   }
+  .chapter-paper-card .resource-meta {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.45rem;
+  }
+  .chapter-paper-card .resource-code,
+  .chapter-paper-card .resource-badge {
+    font-size: 0.62rem !important;
+    padding: 0.16rem 0.48rem !important;
+    line-height: 1.2 !important;
+    white-space: nowrap;
+  }
   .inpage-dir-hero {
     padding: 1.25rem 0 0.85rem;
   }
