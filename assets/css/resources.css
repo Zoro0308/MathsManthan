@@ -2285,8 +2285,9 @@ section:has(> .chapter-drilldown-header),
   background: rgba(255, 255, 255, 0.96);
   border: 1px solid #e7e3d8;
   border-radius: 18px;
-  padding: 1.75rem 2rem;
+  padding: 1.5rem 2rem;
   margin-bottom: 1.75rem;
+  text-align: center;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   box-shadow: 0 8px 24px rgba(10, 29, 55, 0.06);
@@ -2295,7 +2296,8 @@ section:has(> .chapter-drilldown-header),
 .drilldown-title {
   font-size: clamp(1.6rem, 3.2vw, 2.3rem);
   font-weight: 800;
-  margin: 0.6rem 0 0.45rem;
+  margin: 0 auto;
+  text-align: center;
   color: #001E4A;
   letter-spacing: -0.02em;
 }

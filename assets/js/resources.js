@@ -352,19 +352,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       <div class="chapter-drilldown-banner">
 
-        <div class="resource-meta" style="margin-bottom: 0.5rem;">
-
-          <span class="resource-code">${code}</span>
-
-          ${metaBadge ? `<span class="resource-badge badge-standard">${metaBadge}</span>` : ''}
-
-          ${testCount > 0 ? `<span class="resource-badge badge-tests">[ ${testCount} Test${testCount > 1 ? 's' : ''} Available ]</span>` : ''}
-
-        </div>
-
         <h2 class="drilldown-title">${title}</h2>
-
-        <p class="drilldown-desc">${desc}</p>
 
       </div>
 
