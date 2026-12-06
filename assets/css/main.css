@@ -3234,3 +3234,44 @@ body[data-bg-flow="hybrid"] .site-footer {
     padding: 0 0.9rem;
   }
 }
+
+/* ==========================================================================
+   Mobile Uniform Compact Pill Buttons (Reviews, WhatsApp, Maps, Hero CTA)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .reviews-actions .btn,
+  .btn-rate-google,
+  .btn-read-reviews,
+  .btn-whatsapp,
+  .btn-map-directions,
+  .location-actions .btn,
+  .hero-actions .btn,
+  .hero-cta-group .btn,
+  .inquiry-submit-btn {
+    padding: 0 0.85rem !important;
+    font-size: 0.78rem !important;
+    width: 284px !important;
+    min-width: 284px !important;
+    max-width: 284px !important;
+    height: 42px !important;
+    min-height: 42px !important;
+    max-height: 42px !important;
+    margin: 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.35rem !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+  }
+
+  .reviews-actions,
+  .location-actions,
+  .hero-actions,
+  .hero-cta-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.65rem;
+  }
+}

@@ -1,0 +1,217 @@
+/* ==========================================================================
+   Maths Manthan | 3D Cylindrical Google Maps Reviews Carousel
+   ========================================================================== */
+
+.reviews-section .section-title-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+}
+
+.reviews-cylinder-wrapper {
+  position: relative;
+  width: 100%;
+  margin: 0 auto 1.25rem;
+}
+
+.reviews-cylinder-stage {
+  position: relative;
+  width: 100%;
+  height: clamp(330px, 44vh, 410px);
+  perspective: 920px;
+  perspective-origin: 50% 50%;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 11%, #000 89%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 11%, #000 89%, transparent 100%);
+}
+
+.reviews-cylinder-stage.is-dragging {
+  cursor: grabbing;
+}
+
+.reviews-cylinder-track {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+}
+
+.reviews-cylinder-stage .review-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 340px;
+  height: 265px;
+  margin-left: -170px;
+  margin-top: -132.5px;
+  background: #0b1930;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  will-change: transform, opacity, filter;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-theme="light"] .reviews-cylinder-stage .review-card {
+  background: #ffffff;
+}
+
+.reviews-cylinder-stage .review-card .review-quote {
+  max-height: 130px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(218, 155, 24, 0.35) transparent;
+}
+
+.reviews-cylinder-stage .review-card.is-active {
+  border-color: rgba(218, 155, 24, 0.72);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35), 0 0 22px rgba(218, 155, 24, 0.22);
+}
+
+[data-theme="light"] .reviews-cylinder-stage .review-card.is-active {
+  border-color: rgba(218, 155, 24, 0.85);
+  box-shadow: 0 12px 30px rgba(0, 30, 74, 0.12), 0 0 18px rgba(218, 155, 24, 0.2);
+}
+
+/* Navigation Arrows */
+.reviews-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 250;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(218, 155, 24, 0.45);
+  background: rgba(10, 29, 55, 0.78);
+  color: #DA9B18;
+  font-size: 1.15rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+}
+
+.reviews-nav-btn:hover,
+.reviews-nav-btn:focus-visible {
+  background: #DA9B18;
+  color: #001E4A;
+  border-color: #DA9B18;
+  transform: translateY(-50%) scale(1.08);
+  outline: none;
+}
+
+.reviews-nav-prev {
+  left: 12px;
+}
+
+.reviews-nav-next {
+  right: 12px;
+}
+
+[data-theme="light"] .reviews-nav-btn {
+  background: rgba(255, 255, 255, 0.9);
+  color: #001E4A;
+  border-color: rgba(0, 30, 74, 0.2);
+  box-shadow: 0 4px 12px rgba(0, 30, 74, 0.12);
+}
+
+[data-theme="light"] .reviews-nav-btn:hover,
+[data-theme="light"] .reviews-nav-btn:focus-visible {
+  background: #001E4A;
+  color: #ffffff;
+  border-color: #001E4A;
+}
+
+/* Pagination Dots */
+.reviews-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.reviews-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  border: none;
+  padding: 0;
+  background: rgba(148, 163, 184, 0.4);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.reviews-dot:hover,
+.reviews-dot:focus-visible {
+  background: rgba(218, 155, 24, 0.75);
+  outline: none;
+}
+
+.reviews-dot.is-active {
+  width: 24px;
+  background: #DA9B18;
+  box-shadow: 0 0 8px rgba(218, 155, 24, 0.45);
+}
+
+[data-theme="light"] .reviews-dot {
+  background: rgba(0, 30, 74, 0.2);
+}
+
+[data-theme="light"] .reviews-dot.is-active {
+  background: #DA9B18;
+}
+
+/* Mobile Responsive Scaling */
+@media (max-width: 640px) {
+  .reviews-cylinder-stage {
+    height: clamp(310px, 44vh, 360px);
+  }
+  .reviews-cylinder-stage .review-card {
+    width: 256px;
+    height: 250px;
+    margin-left: -128px;
+    margin-top: -125px;
+    padding: 1.05rem;
+  }
+  .reviews-nav-btn {
+    width: auto;
+    height: auto;
+    padding: 4px 6px;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    font-size: 1.15rem;
+    opacity: 0.85;
+  }
+  .reviews-nav-btn:hover,
+  .reviews-nav-btn:focus-visible {
+    background: transparent !important;
+    color: #DA9B18 !important;
+    opacity: 1;
+  }
+  .reviews-nav-prev {
+    left: -14px;
+  }
+  .reviews-nav-next {
+    right: -14px;
+  }
+}

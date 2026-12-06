@@ -92,7 +92,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
   <link rel="preload" as="image" href="assets/images/manthan-portrait.webp" type="image/webp" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/variables.css">
-  <link rel="stylesheet" href="assets/css/main.css?v=2.2">
+  <link rel="stylesheet" href="assets/css/main.css?v=2.3">
+  <link rel="stylesheet" href="assets/css/reviews-cylinder.css">
   <link rel="stylesheet" href="assets/css/exam-popup.css">
 
   <!-- Immediate Theme Initialization (prevents flash) -->
@@ -162,7 +163,7 @@
           <div class="hero-top-bar">
             <div class="hero-pill">
               <span class="dot"></span>
-              <span>ADMISSIONS OPEN FOR NEW ACADEMIC BATCHES</span>
+              <span>ADMISSIONS OPEN</span>
             </div>
           </div>
           
@@ -411,49 +412,15 @@
           </div>
         </div>
 
-        <div class="reviews-grid">
-          <!-- Review Card 1: Arjun Singh -->
-          <div class="review-card">
-            <div class="review-header">
-              <div class="reviewer-avatar">AS</div>
-              <div class="reviewer-meta">
-                <h4 class="reviewer-name">Arjun Singh</h4>
-                <div class="review-stars-row">
-                  <span class="review-stars">★★★★★</span>
-                  <span class="review-verified-badge">✔ Verified Review</span>
-                </div>
-              </div>
-            </div>
-                        <p class="review-quote">
-              "My maths teacher explains every topic in a very easy and simple way. They clear all my doubts and help me improve my maths skills. The teaching style is excellent, and the learning environment is very good. Highly recommended for students who want to improve in mathematics!"
-            </p>
-            <div class="review-footer">
-              <span class="review-source">📍 Posted on Google Maps</span>
-              <span class="review-timing">Recent Batch</span>
-            </div>
+        <div class="reviews-cylinder-wrapper">
+          <button type="button" class="reviews-nav-btn reviews-nav-prev" id="reviewsPrevBtn" aria-label="Previous review">&larr;</button>
+          <div class="reviews-cylinder-stage" id="reviewsCylinderStage">
+            <div class="reviews-cylinder-track" id="reviewsCylinderTrack"></div>
           </div>
-
-          <!-- Review Card 2: Nipun Kumar Sahrawat -->
-          <div class="review-card">
-            <div class="review-header">
-              <div class="reviewer-avatar">NS</div>
-              <div class="reviewer-meta">
-                <h4 class="reviewer-name">Nipun Kumar Sahrawat</h4>
-                <div class="review-stars-row">
-                  <span class="review-stars">★★★★★</span>
-                  <span class="review-verified-badge">✔ Verified Review</span>
-                </div>
-              </div>
-            </div>
-                        <p class="review-quote">
-              "An incredibly friendly and patient math teacher who makes learning stress-free and fun. Their supportive style completely boosted my confidence!"
-            </p>
-            <div class="review-footer">
-              <span class="review-source">📍 Posted on Google Maps</span>
-              <span class="review-timing">Recent Batch</span>
-            </div>
-          </div>
+          <button type="button" class="reviews-nav-btn reviews-nav-next" id="reviewsNextBtn" aria-label="Next review">&rarr;</button>
         </div>
+
+        <div class="reviews-dots" id="reviewsDots" aria-label="Review pagination"></div>
 
         <!-- Review Action Buttons -->
         <div class="reviews-actions">
@@ -588,7 +555,7 @@
 
         <div class="location-action-wrap">
           <a href="https://maps.app.goo.gl/33ciqPMnbs77ZCjk8" target="_blank" class="btn-map-directions">
-            <span class="map-icon">📍</span> Open in Google Maps & Get Directions ↗
+            <span class="map-icon">📍</span> Open in Google Maps & Get Directions
           </a>
         </div>
       </div>
@@ -920,5 +887,6 @@
   <script src="assets/js/main.js"></script>
   <script src="assets/js/solar-matrix.js?v=2.0"></script>
   <script src="assets/js/exam-popup.js" defer></script>
+  <script src="assets/js/reviews-cylinder.js" defer></script>
 </body>
 </html>
