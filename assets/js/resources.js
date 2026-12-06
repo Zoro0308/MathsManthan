@@ -2669,6 +2669,8 @@ document.addEventListener('DOMContentLoaded', () => {
         closeClass8Solutions();
       } else if (typeof isClass9SolutionsOpen !== 'undefined' && isClass9SolutionsOpen) {
         closeClass9Solutions();
+      } else if (typeof isClassChaptersGridOpen !== 'undefined' && isClassChaptersGridOpen) {
+        closeClassChaptersGrid();
       }
     }
   });

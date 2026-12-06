@@ -2147,11 +2147,14 @@ body.matrix-theme .view-mode-btn.active,
 }
 
 /* ==========================================================================
-   Class 8 Ganita Prakash Solutions: Universal Header Navigation Hide (Mobile & Desktop)
+   Universal Header Navigation Hide (Mobile & Desktop)
    ========================================================================== */
 #class8SolutionsNavSection,
+#class9SolutionsNavSection,
 .solutions-nav-container,
-#class8SolutionsSection .chapter-drilldown-header {
+.chapter-nav-container,
+section:has(> .chapter-drilldown-header),
+.chapter-drilldown-header {
   display: none !important;
 }
 
