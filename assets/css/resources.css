@@ -2662,17 +2662,21 @@ body.matrix-theme .view-mode-btn.active,
     font-size: 0.88rem;
     min-height: 42px;
   }
+  .resource-card .resource-meta,
   .chapter-paper-card .resource-meta {
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
-    gap: 0.4rem;
+    gap: 0.35rem;
     margin-bottom: 0.45rem;
+    overflow: hidden;
   }
+  .resource-card .resource-code,
+  .resource-card .resource-badge,
   .chapter-paper-card .resource-code,
   .chapter-paper-card .resource-badge {
-    font-size: 0.62rem !important;
-    padding: 0.16rem 0.48rem !important;
+    font-size: 0.6rem !important;
+    padding: 0.15rem 0.45rem !important;
     line-height: 1.2 !important;
     white-space: nowrap;
   }
@@ -2882,15 +2886,16 @@ body.matrix-theme .view-mode-btn.active,
   h1#class10PageTitle,
   h1#class11PageTitle,
   h1#class12PageTitle {
-    font-size: clamp(1.25rem, 5vw, 1.55rem) !important;
-    line-height: 1.25 !important;
+    font-size: clamp(1.65rem, 6.5vw, 1.95rem) !important;
+    line-height: 1.2 !important;
     margin-bottom: 0.35rem !important;
     padding: 0 0.5rem !important;
   }
   .resources-hero .section-tag {
-    font-size: 0.72rem !important;
-    padding: 0.2rem 0.6rem !important;
-    margin-bottom: 0.4rem !important;
+    font-size: 0.6rem !important;
+    padding: 0.16rem 0.52rem !important;
+    letter-spacing: 0.04em !important;
+    margin-bottom: 0.45rem !important;
   }
   .resources-hero p {
     font-size: 0.88rem !important;

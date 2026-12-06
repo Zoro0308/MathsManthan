@@ -1242,7 +1242,7 @@ document.addEventListener('DOMContentLoaded', () => {
         countBadge.className = 'resource-badge badge-tests';
         metaContainer.appendChild(countBadge);
       }
-      countBadge.textContent = `[ ${items.length} PDF${items.length > 1 ? 's' : ''} Available ]`;
+      countBadge.textContent = `[ ${items.length} PDF${items.length > 1 ? 's' : ''} ]`;
       const stats = card.querySelector('.resource-stats');
       if (stats) {
         stats.textContent = `${items.length} Chapter${items.length > 1 ? 's' : ''}`;
@@ -1460,7 +1460,7 @@ document.addEventListener('DOMContentLoaded', () => {
           countBadge.className = 'resource-badge badge-tests';
           metaContainer.appendChild(countBadge);
         }
-        countBadge.textContent = `[ ${items.length} PDF${items.length > 1 ? 's' : ''} Available ]`;
+        countBadge.textContent = `[ ${items.length} PDF${items.length > 1 ? 's' : ''} ]`;
       }
     });
   }
