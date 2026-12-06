@@ -3275,3 +3275,18 @@ body[data-bg-flow="hybrid"] .site-footer {
     gap: 0.65rem;
   }
 }
+
+/* ==========================================================================
+   Smooth Theme Switching (View Transitions Cross-Fade + Transition Freeze)
+   ========================================================================== */
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.28s;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}

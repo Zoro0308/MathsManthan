@@ -35,12 +35,33 @@ document.addEventListener('DOMContentLoaded', () => {
       const current = document.documentElement.getAttribute('data-theme') || 'dark';
       const nextTheme = current === 'dark' ? 'light' : 'dark';
 
-      document.documentElement.setAttribute('data-theme', nextTheme);
-      localStorage.setItem('mm_theme', nextTheme);
-      updateThemeButton(nextTheme);
+      const applyTheme = () => {
+        document.documentElement.setAttribute('data-theme', nextTheme);
+        localStorage.setItem('mm_theme', nextTheme);
+        updateThemeButton(nextTheme);
+        // Dispatch custom event for real-time canvas animation re-theming
+        window.dispatchEvent(new CustomEvent('mm-theme-change', { detail: { theme: nextTheme } }));
+      };
 
-      // Dispatch custom event for real-time canvas animation re-theming
-      window.dispatchEvent(new CustomEvent('mm-theme-change', { detail: { theme: nextTheme } }));
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      document.documentElement.classList.add('theme-switching');
+
+      if (typeof document.startViewTransition === 'function' && !prefersReducedMotion) {
+        const transition = document.startViewTransition(() => {
+          applyTheme();
+        });
+        transition.finished.finally(() => {
+          document.documentElement.classList.remove('theme-switching');
+        });
+      } else {
+        applyTheme();
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            document.documentElement.classList.remove('theme-switching');
+          });
+        });
+      }
     });
   }
 

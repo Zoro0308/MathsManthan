@@ -2581,11 +2581,11 @@ body.matrix-theme .view-mode-btn.active,
 
 /* Badges for Level 1 & Level 2 */
 .resource-badge.badge-tests {
-  background: rgba(218, 155, 24, 0.15) !important;
-  color: #DA9B18 !important;
-  border: 1px solid rgba(218, 155, 24, 0.35) !important;
-  font-weight: 800 !important;
-  box-shadow: 0 0 8px rgba(218, 155, 24, 0.25) !important;
+  background: #E0F2FE !important;
+  color: #001E4A !important;
+  border: none !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
 }
 
 .resource-badge.badge-test {
