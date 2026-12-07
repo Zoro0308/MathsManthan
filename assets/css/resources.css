@@ -1481,13 +1481,14 @@ body.matrix-theme .tag-chapter-count,
   }
   .brand-text {
     min-width: 0 !important;
-    overflow: hidden !important;
+    overflow: visible !important;
   }
   .brand-title {
-    font-size: 0.98rem !important;
+    max-width: 110px !important;
+    font-size: 0.95rem !important;
     letter-spacing: 0.02em !important;
     line-height: 1.15 !important;
-    white-space: nowrap !important;
+    white-space: normal !important;
   }
   .brand-subtitle {
     font-size: 0.6rem !important;
