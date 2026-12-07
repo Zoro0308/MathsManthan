@@ -40,7 +40,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
   <link rel="stylesheet" href="assets/css/variables.css">
   <link rel="stylesheet" href="assets/css/main.css">
-  <link rel="stylesheet" href="assets/css/resources.css?v=5.0">
+  <link rel="stylesheet" href="assets/css/resources.css?v=6.4">
 
   <!-- Immediate Theme Initialization (prevents flash) -->
   <script>
@@ -104,15 +104,39 @@
       box-shadow: 0 2px 8px rgba(218, 155, 24, 0.4);
     }
 
-    /* Breadcrumbs */
+    /* Breadcrumbs: Hidden for clean UI matching class-10.html */
     .pyq-breadcrumbs {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--color-text-muted, #94a3b8);
-      margin-bottom: 1.25rem;
+      display: none !important;
+    }
+    @media (max-width: 768px) {
+      .mode-indicator-bar {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0.75rem !important;
+        padding: 0.85rem !important;
+      }
+      .mode-indicator-label {
+        display: none !important;
+      }
+      .mode-switch-group {
+        width: 100% !important;
+        justify-content: center !important;
+      }
+      .mode-tab-btn {
+        flex: 1 1 0 !important;
+        justify-content: center !important;
+        white-space: nowrap !important;
+        font-size: 0.8rem !important;
+        padding: 0.42rem 0.65rem !important;
+      }
+      .mode-indicator-bar .search-box {
+        max-width: 100% !important;
+        width: 100% !important;
+      }
+      .mode-indicator-bar .view-mode-selector-wrap {
+        width: 100% !important;
+        justify-content: center !important;
+      }
     }
     .pyq-breadcrumbs a {
       color: var(--color-accent, #DA9B18);
@@ -358,50 +382,29 @@
     </div>
   </header>
 
-  <main style="padding-top: 5rem; min-height: 80vh;">
-    <!-- Hero / Title Section -->
-    <section class="class-hero" style="text-align: center; padding: 2.5rem 1rem 1.5rem;">
+  <main style="min-height: 80vh;">
+    <!-- Resource Hub Hero (Matching class-10.html) -->
+    <section class="resources-hero">
       <div class="container">
         <div class="pyq-breadcrumbs" id="breadcrumbs">
           <a href="index.html">Home</a> &gt; 
           <a href="class-10.html">Class 10</a> &gt; 
           <span id="breadcrumbCurrent">CBSE Board PYQs (2009–2026)</span>
         </div>
-        <h1 style="font-size: 2.3rem; font-weight: 800; margin-bottom: 0.5rem; letter-spacing: -0.02em;">
-          CBSE Class 10 Maths Board PYQs
-        </h1>
-        <p style="color: var(--color-text-muted, #94a3b8); font-size: 1.05rem; max-width: 650px; margin: 0 auto;">
-          Official question papers from 2009 to 2026 (170 Papers) including Standard, Basic, Compartment, Re-test and Archives.
-        </p>
+        <span class="section-tag">Board Examination • 2009–2026</span>
+        <h1>CBSE Class 10 Maths Board PYQs</h1>
       </div>
     </section>
 
     <!-- Controls Bar -->
-    <section class="container" style="margin-bottom: 2rem;">
-      <div class="mode-indicator-bar">
-        <div style="display: flex; align-items: center; gap: 0.75rem;">
-          <span style="font-size: 0.9rem; font-weight: 600; color: var(--color-text-muted);">Current Mode:</span>
-          <div class="mode-switch-group">
-            <button id="modeViewBtn" class="mode-tab-btn active view-mode" onclick="switchMode('view')">
-              👁️ View Mode
-            </button>
-            <button id="modeDownloadBtn" class="mode-tab-btn download-mode" onclick="switchMode('download')">
-              📥 Download Mode
-            </button>
-          </div>
-        </div>
-
-        <div class="search-box" style="flex: 1; max-width: 380px;">
-          <span class="search-icon">🔍</span>
-          <input type="text" id="paperSearch" class="search-input" placeholder="Search papers (e.g. 30/1/1, Basic, 2026)..." oninput="filterItems()">
-        </div>
-
+    <section class="container" style="padding-top: 1.25rem; margin-bottom: 1.75rem;">
+      <div class="mode-indicator-bar" style="justify-content: flex-end;">
         <div class="view-mode-selector-wrap">
           <button type="button" class="view-mode-btn" data-view-mode="extra-large" onclick="setViewMode('extra-large')" title="Extra large icons">
-            <span>⬜</span> Extra Large
+            <span>■</span> Extra Large
           </button>
           <button type="button" class="view-mode-btn" data-view-mode="large" onclick="setViewMode('large')" title="Large icons">
-            <span>🔲</span> Large
+            <span>■</span> Large
           </button>
           <button type="button" class="view-mode-btn" data-view-mode="content" onclick="setViewMode('content')" title="Content row view">
             <span>☰</span> Content
@@ -415,9 +418,6 @@
       
       <!-- VIEW 1: FOLDERS LIST -->
       <div id="foldersView">
-        <h2 style="font-size: 1.35rem; font-weight: 700; margin-bottom: 1.25rem; display: flex; align-items: center; gap: 0.5rem;">
-          📁 Select an Exam Year / Series
-        </h2>
         <div class="resources-grid" id="foldersGrid"></div>
       </div>
 
@@ -542,12 +542,14 @@
     function updateModeUI() {
       const viewBtn = document.getElementById('modeViewBtn');
       const downloadBtn = document.getElementById('modeDownloadBtn');
-      if (currentMode === 'view') {
-        viewBtn.className = 'mode-tab-btn active view-mode';
-        downloadBtn.className = 'mode-tab-btn';
-      } else {
-        viewBtn.className = 'mode-tab-btn';
-        downloadBtn.className = 'mode-tab-btn active download-mode';
+      if (viewBtn && downloadBtn) {
+        if (currentMode === 'view') {
+          viewBtn.className = 'mode-tab-btn active view-mode';
+          downloadBtn.className = 'mode-tab-btn';
+        } else {
+          viewBtn.className = 'mode-tab-btn';
+          downloadBtn.className = 'mode-tab-btn active download-mode';
+        }
       }
       if (currentActiveFolder) {
         renderPapers(currentActiveFolder);
@@ -575,21 +577,23 @@
 
         const card = document.createElement('div');
         card.className = 'resource-card folder-card';
+        card.style.cursor = 'pointer';
         card.innerHTML = `
           <div>
             <div class="resource-meta">
               <span class="resource-code">${folder.badge}</span>
               <span class="resource-badge badge-standard">${folder.files.length} Papers</span>
             </div>
-            <div class="folder-icon-wrap">📂</div>
             <h3 class="resource-title">${folder.title}</h3>
             <p class="resource-desc">
               Complete set of Standard & Basic papers with all regions/series for this academic session.
             </p>
           </div>
           <div class="resource-footer">
-            <span class="resource-stats">Explore Folder</span>
-            <span style="font-weight: 700; color: var(--color-accent); font-size: 0.9rem;">Open Papers &rarr;</span>
+            <span class="resource-stats">${folder.files.length} Papers</span>
+            <button type="button" class="btn-open-dir">
+              <span>📂 Open Board PYQs &rarr;</span>
+            </button>
           </div>
         `;
         card.onclick = () => openFolder(folder);
@@ -618,7 +622,8 @@
       document.getElementById('papersView').style.display = 'none';
       document.getElementById('foldersView').style.display = 'block';
       document.getElementById('breadcrumbCurrent').textContent = 'CBSE Board PYQs (2022–2026)';
-      renderFolders(document.getElementById('paperSearch').value.toLowerCase().trim());
+      const searchEl = document.getElementById('paperSearch');
+      renderFolders(searchEl ? searchEl.value.toLowerCase().trim() : '');
     }
 
     // Render Papers inside selected folder
@@ -628,7 +633,8 @@
       let visibleCount = 0;
 
       folder.files.forEach(file => {
-        const searchVal = filterText || document.getElementById('paperSearch').value.toLowerCase().trim();
+        const searchEl = document.getElementById('paperSearch');
+        const searchVal = filterText || (searchEl ? searchEl.value.toLowerCase().trim() : '');
         if (searchVal && !file.name.toLowerCase().includes(searchVal)) return;
 
         visibleCount++;
@@ -643,7 +649,7 @@
         // Badge determination (Standard vs Basic)
         const isBasic = file.name.toLowerCase().includes('basic');
         const badgeText = isBasic ? 'Basic Maths' : 'Standard Maths';
-        const badgeClass = isBasic ? 'badge-standard' : 'badge-pyq';
+        const badgeClass = 'badge-standard';
 
         card.innerHTML = `
           <div>
@@ -660,15 +666,10 @@
           </div>
           <div class="resource-footer">
             <span class="resource-stats">80 Marks</span>
-            <div>
-              ${currentMode === 'view' ? 
-                `<a href="${viewUrl}" target="_blank" rel="noopener noreferrer" class="paper-action-btn btn-view" title="Read paper in browser">
-                   👁️ View Paper
-                 </a>` : 
-                `<a href="${downloadUrl}" target="_blank" rel="noopener noreferrer" class="paper-action-btn btn-download" title="Direct download PDF">
-                   📥 Download PDF
-                 </a>`
-              }
+            <div class="pdf-toggle-box">
+              <a href="${viewUrl}" target="_blank" rel="noopener noreferrer" class="pdf-toggle-btn btn-view" title="View PDF in browser without downloading">View PDF</a>
+              <span class="pdf-toggle-divider"></span>
+              <a href="${downloadUrl}" target="_blank" rel="noopener noreferrer" class="pdf-toggle-btn btn-download" title="Direct download PDF">Download</a>
             </div>
           </div>
         `;
@@ -679,7 +680,8 @@
     }
 
     function filterItems() {
-      const term = document.getElementById('paperSearch').value.toLowerCase().trim();
+      const searchEl = document.getElementById('paperSearch');
+      const term = searchEl ? searchEl.value.toLowerCase().trim() : '';
       if (currentActiveFolder) {
         renderPapers(currentActiveFolder, term);
       } else {
