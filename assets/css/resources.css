@@ -3042,3 +3042,124 @@ section:has(> .chapter-drilldown-header),
     text-align: center !important;
   }
 }
+
+/* ==========================================================================
+   Desktop Class Overview Alignment & Uniform Pill Precision Fixes
+   ========================================================================== */
+@media (min-width: 769px) {
+  /* 1. Uniform Top Badge Pill Heights */
+  .resource-card .resource-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .resource-card .resource-code,
+  .resource-card .resource-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    line-height: 1.2 !important;
+    padding: 0.24rem 0.65rem !important;
+    height: 26px !important;
+    box-sizing: border-box !important;
+  }
+
+  /* 2. Uniform 215x38px Action Controls & Crisp Column Alignment in Content View */
+  .resources-grid.view-content .resource-card .btn-open-dir,
+  .resources-grid.view-content .resource-card .btn-open-formula-hub,
+  .resources-grid.view-content .resource-card .btn-download-pyq {
+    width: 215px !important;
+    min-width: 215px !important;
+    max-width: 215px !important;
+    height: 38px !important;
+    min-height: 38px !important;
+    padding: 0 0.85rem !important;
+    font-size: 0.84rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+  }
+  .resources-grid.view-content .resource-card .pdf-toggle-box {
+    width: 215px !important;
+    min-width: 215px !important;
+    max-width: 215px !important;
+    height: 38px !important;
+    padding: 3px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    box-sizing: border-box !important;
+  }
+  .resources-grid.view-content .resource-card .pdf-toggle-box .pdf-toggle-btn {
+    flex: 1 1 0 !important;
+    height: 30px !important;
+    padding: 0 0.5rem !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 0.8rem !important;
+  }
+
+  /* 3. Prevent Mid-Word Truncation on Content View Descriptions */
+  .resources-grid.view-content .resource-card .resource-desc {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+    line-height: 1.45 !important;
+  }
+
+  /* 4. Prevent Button & Stats Wrapping in Large (4-col) & Extra Large (3-col) Views */
+  .resources-grid.view-large .resource-card .resource-footer {
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.55rem !important;
+  }
+  .resources-grid.view-large .resource-card .resource-stats,
+  .resources-grid.view-extra-large .resource-card .resource-stats {
+    white-space: nowrap !important;
+  }
+  .resources-grid.view-extra-large .resource-card .resource-footer {
+    gap: 0.65rem !important;
+  }
+  .resources-grid.view-extra-large .resource-card .pdf-toggle-btn {
+    padding: 0.36rem 0.75rem !important;
+    font-size: 0.78rem !important;
+  }
+  .resources-grid.view-large .resource-card .btn-open-dir,
+  .resources-grid.view-large .resource-card .btn-open-formula-hub,
+  .resources-grid.view-large .resource-card .btn-download-pyq,
+  .resources-grid.view-extra-large .resource-card .btn-open-dir,
+  .resources-grid.view-extra-large .resource-card .btn-open-formula-hub,
+  .resources-grid.view-extra-large .resource-card .btn-download-pyq {
+    white-space: nowrap !important;
+    font-size: 0.82rem !important;
+    padding: 0.45rem 1rem !important;
+  }
+
+  /* 5. Prevent Floating Scroll Button From Clipping Footer Address */
+  .site-footer .footer-bottom {
+    padding-right: 4rem !important;
+  }
+}
+
+/* Hide banner & chapter descriptions inside Formula Hub (Desktop & Mobile) */
+#formulaHubView .chapter-drilldown-banner,
+#formulaHubView .resources-grid.view-content .formula-chapter-card .resource-desc {
+  display: none !important;
+}
+
+/* Fix Extra Large 3-col footer overflow inside Formula Hub */
+@media (min-width: 769px) {
+  #formulaHubView .resources-grid.view-extra-large .formula-chapter-card .resource-footer {
+    gap: 0.45rem !important;
+  }
+  #formulaHubView .resources-grid.view-extra-large .formula-chapter-card .resource-stats {
+    font-size: 0.76rem !important;
+    white-space: nowrap !important;
+  }
+  #formulaHubView .resources-grid.view-extra-large .formula-chapter-card .pdf-toggle-btn {
+    padding: 0.32rem 0.62rem !important;
+    font-size: 0.76rem !important;
+  }
+}

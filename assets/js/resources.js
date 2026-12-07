@@ -1619,20 +1619,6 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
         </div>
 
-        <div class="chapter-drilldown-banner">
-          <div class="resource-meta" style="margin-bottom: 0.5rem;">
-            <span class="resource-code">10TH-FORMULAS</span>
-            <span class="resource-badge badge-formula">Quick Revision Handbooks</span>
-            <span class="resource-badge badge-tests" style="background: rgba(245, 158, 11, 0.2); color: #f59e0b; border-color: rgba(245, 158, 11, 0.4);">
-              [ 14 Chapters Available ]
-            </span>
-          </div>
-          <h2 class="drilldown-title">Complete Class 10 Formula Cheat Sheets</h2>
-          <p class="drilldown-desc">
-            Chapter-wise comprehensive mathematical handbooks covering every definition, theorem, algebraic formula, trigonometric identity, and mensuration relation for board exam revision.
-          </p>
-        </div>
-
         <div class="drilldown-toolbar-bar">
           <div class="search-box" style="flex: 1; max-width: 380px;">
             <span class="search-icon">🔍</span>
@@ -1659,7 +1645,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div>
                   <div class="resource-meta">
                     <span class="resource-code">CH-${String(idx + 1).padStart(2, '0')}</span>
-                    <span class="resource-badge badge-formula">${ch.num}</span>
+                    <span class="resource-badge badge-standard">${ch.num}</span>
                   </div>
                   <h3 class="resource-title">${ch.title}</h3>
                   <p class="resource-desc">${ch.desc}</p>
