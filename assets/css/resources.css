@@ -3047,20 +3047,36 @@ section:has(> .chapter-drilldown-header),
    Desktop Class Overview Alignment & Uniform Pill Precision Fixes
    ========================================================================== */
 @media (min-width: 769px) {
-  /* 1. Uniform Top Badge Pill Heights */
+  /* 1. Sleek 17px Top Badge Pills & Clear Title Hierarchy (Desktop Only) */
   .resource-card .resource-meta {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.4rem;
+    margin-bottom: 0.65rem !important;
   }
   .resource-card .resource-code,
-  .resource-card .resource-badge {
+  .resource-card .resource-badge,
+  .resources-grid.view-large .resource-card .resource-code,
+  .resources-grid.view-large .resource-card .resource-badge {
     display: inline-flex !important;
     align-items: center !important;
-    line-height: 1.2 !important;
-    padding: 0.24rem 0.65rem !important;
-    height: 26px !important;
+    font-size: 0.6rem !important;
+    line-height: 1.1 !important;
+    padding: 0.1rem 0.42rem !important;
+    height: 17px !important;
     box-sizing: border-box !important;
+  }
+  .resources-grid.view-content .resource-card .resource-title {
+    font-size: 1.42rem !important;
+    line-height: 1.28 !important;
+  }
+  .resources-grid.view-large .resource-card .resource-title {
+    font-size: 1.26rem !important;
+    line-height: 1.28 !important;
+  }
+  .resources-grid.view-extra-large .resource-card .resource-title {
+    font-size: 1.5rem !important;
+    line-height: 1.28 !important;
   }
 
   /* 2. Uniform 215x38px Action Controls & Crisp Column Alignment in Content View */
@@ -3101,12 +3117,9 @@ section:has(> .chapter-drilldown-header),
     font-size: 0.8rem !important;
   }
 
-  /* 3. Prevent Mid-Word Truncation on Content View Descriptions */
+  /* 3. Hide Card Descriptions in Content View (Desktop) */
   .resources-grid.view-content .resource-card .resource-desc {
-    white-space: normal !important;
-    overflow: visible !important;
-    text-overflow: unset !important;
-    line-height: 1.45 !important;
+    display: none !important;
   }
 
   /* 4. Prevent Button & Stats Wrapping in Large (4-col) & Extra Large (3-col) Views */
