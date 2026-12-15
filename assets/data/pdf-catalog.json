@@ -5615,31 +5615,119 @@
       "order": 0
     }
   ],
-  "class-10/sample-papers/official-2026-27": "assets/pdfs/class-10/sample-papers/official-2026-27/Class10_Maths_Standard_SPQ.pdf",
-  "class-10/sample-papers/official-2026-27__all": [
-    "assets/pdfs/class-10/sample-papers/official-2026-27/Class10_Maths_Standard_SPQ.pdf",
-    "assets/pdfs/class-10/sample-papers/official-2026-27/Class10_Maths_Standard_SPQ_Solutions.pdf"
+  "class-10/sample-papers/official": "assets/pdfs/class-10/sample-papers/official/Class10_Maths_Standard_SPQ.pdf",
+  "class-10/sample-papers/official__all": [
+    "assets/pdfs/class-10/sample-papers/official/2022-23_MathsStandard_SQP.pdf",
+    "assets/pdfs/class-10/sample-papers/official/2022-23_MathsStandard_SQP_Solutions.pdf",
+    "assets/pdfs/class-10/sample-papers/official/2023-24_MathsStandard_SQP.pdf",
+    "assets/pdfs/class-10/sample-papers/official/2023-24_MathsStandard_SQP_Solutions.pdf",
+    "assets/pdfs/class-10/sample-papers/official/2024-25_MathsStandard_SQP.pdf",
+    "assets/pdfs/class-10/sample-papers/official/2024-25_MathsStandard_SQP_Solutions.pdf",
+    "assets/pdfs/class-10/sample-papers/official/2025-26_MathsStandard_SQP.pdf",
+    "assets/pdfs/class-10/sample-papers/official/2025-26_MathsStandard_SQP_Solutions.pdf",
+    "assets/pdfs/class-10/sample-papers/official/Class10_Maths_Standard_SPQ.pdf",
+    "assets/pdfs/class-10/sample-papers/official/Class10_Maths_Standard_SPQ_Solutions.pdf"
   ],
-  "class-10/sample-papers/official-2026-27__items": [
+  "class-10/sample-papers/official__items": [
     {
       "name": "Class10_Maths_Standard_SPQ.pdf",
-      "path": "assets/pdfs/class-10/sample-papers/official-2026-27/Class10_Maths_Standard_SPQ.pdf",
-      "title": "Chapter Notes: Class10_Maths_Standard_Spq",
-      "code": "CHAPTER NOTES",
-      "badge": "Study Material",
-      "type": "material",
+      "path": "assets/pdfs/class-10/sample-papers/official/Class10_Maths_Standard_SPQ.pdf",
+      "title": "CBSE Sample Question Paper 2026-27 (Standard)",
+      "code": "SQP-2026-27",
+      "badge": "Sample Paper",
+      "type": "test",
       "size": "2.9 MB",
-      "order": 0
+      "order": 9741
     },
     {
       "name": "Class10_Maths_Standard_SPQ_Solutions.pdf",
-      "path": "assets/pdfs/class-10/sample-papers/official-2026-27/Class10_Maths_Standard_SPQ_Solutions.pdf",
-      "title": "Solutions & Answer Key",
-      "code": "SOLUTIONS",
-      "badge": "Answer Key",
+      "path": "assets/pdfs/class-10/sample-papers/official/Class10_Maths_Standard_SPQ_Solutions.pdf",
+      "title": "CBSE Sample Paper 2026-27 \u2014 Marking Scheme & Solutions",
+      "code": "SQP-2026-27-SOL",
+      "badge": "Marking Scheme",
       "type": "solution",
       "size": "745 KB",
-      "order": 95
+      "order": 9742
+    },
+    {
+      "name": "2025-26_MathsStandard_SQP.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2025-26_MathsStandard_SQP.pdf",
+      "title": "CBSE Sample Question Paper 2025-26 (Standard)",
+      "code": "SQP-2025-26",
+      "badge": "Sample Paper",
+      "type": "test",
+      "size": "500 KB",
+      "order": 9751
+    },
+    {
+      "name": "2025-26_MathsStandard_SQP_Solutions.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2025-26_MathsStandard_SQP_Solutions.pdf",
+      "title": "CBSE Sample Paper 2025-26 \u2014 Marking Scheme & Solutions",
+      "code": "SQP-2025-26-SOL",
+      "badge": "Marking Scheme",
+      "type": "solution",
+      "size": "456 KB",
+      "order": 9752
+    },
+    {
+      "name": "2024-25_MathsStandard_SQP.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2024-25_MathsStandard_SQP.pdf",
+      "title": "CBSE Sample Question Paper 2024-25 (Standard)",
+      "code": "SQP-2024-25",
+      "badge": "Sample Paper",
+      "type": "test",
+      "size": "676 KB",
+      "order": 9761
+    },
+    {
+      "name": "2024-25_MathsStandard_SQP_Solutions.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2024-25_MathsStandard_SQP_Solutions.pdf",
+      "title": "CBSE Sample Paper 2024-25 \u2014 Marking Scheme & Solutions",
+      "code": "SQP-2024-25-SOL",
+      "badge": "Marking Scheme",
+      "type": "solution",
+      "size": "462 KB",
+      "order": 9762
+    },
+    {
+      "name": "2023-24_MathsStandard_SQP.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2023-24_MathsStandard_SQP.pdf",
+      "title": "CBSE Sample Question Paper 2023-24 (Standard)",
+      "code": "SQP-2023-24",
+      "badge": "Sample Paper",
+      "type": "test",
+      "size": "1.6 MB",
+      "order": 9771
+    },
+    {
+      "name": "2023-24_MathsStandard_SQP_Solutions.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2023-24_MathsStandard_SQP_Solutions.pdf",
+      "title": "CBSE Sample Paper 2023-24 \u2014 Marking Scheme & Solutions",
+      "code": "SQP-2023-24-SOL",
+      "badge": "Marking Scheme",
+      "type": "solution",
+      "size": "490 KB",
+      "order": 9772
+    },
+    {
+      "name": "2022-23_MathsStandard_SQP.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2022-23_MathsStandard_SQP.pdf",
+      "title": "CBSE Sample Question Paper 2022-23 (Standard)",
+      "code": "SQP-2022-23",
+      "badge": "Sample Paper",
+      "type": "test",
+      "size": "688 KB",
+      "order": 9781
+    },
+    {
+      "name": "2022-23_MathsStandard_SQP_Solutions.pdf",
+      "path": "assets/pdfs/class-10/sample-papers/official/2022-23_MathsStandard_SQP_Solutions.pdf",
+      "title": "CBSE Sample Paper 2022-23 \u2014 Marking Scheme & Solutions",
+      "code": "SQP-2022-23-SOL",
+      "badge": "Marking Scheme",
+      "type": "solution",
+      "size": "461 KB",
+      "order": 9782
     }
   ],
   "class-10/sample-papers/practice": "assets/pdfs/class-10/sample-papers/practice/ncert-class-10-practice-sample-paper-2026-27.pdf",
@@ -5651,22 +5739,22 @@
     {
       "name": "ncert-class-10-practice-sample-paper-2026-27.pdf",
       "path": "assets/pdfs/class-10/sample-papers/practice/ncert-class-10-practice-sample-paper-2026-27.pdf",
-      "title": "Chapter Notes: Ncert Class 10 Practice Sample Paper 2026 27",
-      "code": "CHAPTER NOTES",
-      "badge": "Study Material",
-      "type": "material",
+      "title": "NCERT Practice Sample Paper 2026-27 (SQP)",
+      "code": "SQP-2026-27",
+      "badge": "Practice Paper",
+      "type": "test",
       "size": "2 KB",
-      "order": 0
+      "order": 9741
     },
     {
       "name": "ncert-class-10-practice-sample-paper-solution-2026-27.pdf",
       "path": "assets/pdfs/class-10/sample-papers/practice/ncert-class-10-practice-sample-paper-solution-2026-27.pdf",
-      "title": "Solutions & Answer Key",
-      "code": "SOLUTIONS",
-      "badge": "Answer Key",
+      "title": "Practice Sample Paper 2026-27 \u2014 Solutions",
+      "code": "SQP-2026-27-SOL",
+      "badge": "Marking Scheme",
       "type": "solution",
       "size": "2 KB",
-      "order": 95
+      "order": 9742
     }
   ],
   "class-11/formula": "assets/pdfs/class-11/formula/class11-master-formula-handbook.pdf",

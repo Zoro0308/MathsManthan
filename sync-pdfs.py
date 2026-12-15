@@ -100,7 +100,7 @@ def init_folders():
 
         'class-9': [f'ch-{i:02d}' for i in range(1, 15)] + ['formula'],
 
-        'class-10': [f'ch-{i:02d}' for i in range(1, 15)] + ['formula', 'pyq', 'mock', 'sample-papers/official-2026-27', 'sample-papers/practice'],
+        'class-10': [f'ch-{i:02d}' for i in range(1, 15)] + ['formula', 'pyq', 'mock', 'sample-papers/official', 'sample-papers/practice'],
 
         'class-11': [f'ch-{i:02d}' for i in range(1, 15)] + ['formula'],
 
@@ -250,6 +250,73 @@ def classify_pdf(filename, full_path, rel_folder):
             'order': order
         }
 
+    # Check for sample paper / solution in sample-papers or SQP/SPQ files
+    if any(k in fn_lower for k in ['sample', 'sqp', 'spq']) or 'sample-papers' in rel_folder:
+        is_sol = any(k in fn_lower for k in ['solution', 'sol', 'ans', 'key', 'marking', 'ms'])
+        is_practice = 'practice' in rel_folder or 'practice' in fn_lower
+        ym = re.search(r'(20\d{2})[-_](\d{2})', fn_lower)
+        if not ym and ('sample-papers/official' in rel_folder):
+            session = '2026-27'
+            start_year = 2026
+        elif ym:
+            session = f"{ym.group(1)}-{ym.group(2)}"
+            start_year = int(ym.group(1))
+        else:
+            session = ''
+            start_year = 0
+
+        if session:
+            base_order = (3000 - start_year) * 10
+            if is_sol:
+                title = f"Practice Sample Paper {session} — Solutions" if is_practice else f"CBSE Sample Paper {session} — Marking Scheme & Solutions"
+                code = f"SQP-{session}-SOL"
+                badge = "Marking Scheme"
+                order = base_order + 2
+                item_type = 'solution'
+            else:
+                title = f"NCERT Practice Sample Paper {session} (SQP)" if is_practice else f"CBSE Sample Question Paper {session} (Standard)"
+                code = f"SQP-{session}"
+                badge = 'Practice Paper' if is_practice else 'Sample Paper'
+                order = base_order + 1
+                item_type = 'test'
+            return {
+                'name': filename,
+                'path': f'assets/pdfs/{rel_folder}/{filename}',
+                'title': title,
+                'code': code,
+                'badge': badge,
+                'type': item_type,
+                'size': format_size(sz),
+                'order': order
+            }
+
+        m = re.search(r'(?:sample|paper|set|sqp|spq)[-_\s]*(\d+)', fn_lower)
+        num = m.group(1) if m else ''
+        if num and int(num) >= 100:
+            num = ''
+        if is_sol:
+            title = f"Sample Paper {num} — Marking Scheme & Solutions" if num else "Marking Scheme & Detailed Solutions"
+            code = f"SQP-{int(num):02d}-SOL" if num else "MARKING SCHEME"
+            badge = "Marking Scheme"
+            order = (int(num) * 10 + 2) if num else 2
+            item_type = 'solution'
+        else:
+            title = f"NCERT Practice Sample Paper {num} (SQP)" if num and is_practice else (f"CBSE Sample Question Paper {num} (SQP)" if num else ("NCERT Practice Sample Paper (SQP)" if is_practice else "CBSE Sample Question Paper (SQP)"))
+            code = f"SQP-{int(num):02d}" if num else "QUESTION PAPER"
+            badge = 'Practice Paper' if is_practice else 'Sample Paper'
+            order = (int(num) * 10 + 1) if num else 1
+            item_type = 'test'
+        return {
+            'name': filename,
+            'path': f'assets/pdfs/{rel_folder}/{filename}',
+            'title': title,
+            'code': code,
+            'badge': badge,
+            'type': item_type,
+            'size': format_size(sz),
+            'order': order
+        }
+
     # Check for solution / answer key
     if any(k in fn_lower for k in ['solution', 'sol', 'ans', 'key', 'marking', 'ms']):
         m = re.search(r'(?:test|sample|paper|set|sqp)[-_\s]*(\d+)', fn_lower)
@@ -260,11 +327,6 @@ def classify_pdf(filename, full_path, rel_folder):
         code = f"TEST-{int(num):02d}-SOL" if num else "SOLUTIONS"
         order = (int(num) * 10 + 2) if num else 95
         badge = 'Answer Key'
-        if 'sample' in fn_lower or 'sqp' in fn_lower or 'sample-papers' in rel_folder:
-            title = f"Sample Paper {num} — Marking Scheme & Solutions" if num else "Marking Scheme & Detailed Solutions"
-            code = f"SQP-{int(num):02d}-SOL" if num else "MARKING SCHEME"
-            badge = "Marking Scheme"
-            order = (int(num) * 10 + 2) if num else 2
         return {
             'name': filename,
             'path': f'assets/pdfs/{rel_folder}/{filename}',
@@ -274,42 +336,6 @@ def classify_pdf(filename, full_path, rel_folder):
             'type': 'solution',
             'size': format_size(sz),
             'order': order
-        }
-        
-    # Check for sample paper / question paper
-    if any(k in fn_lower for k in ['sample', 'sqp', 'practice']) or 'sample-papers' in rel_folder:
-        m = re.search(r'(?:sample|paper|set|sqp)[-_\s]*(\d+)', fn_lower)
-        num = m.group(1) if m else ''
-        if num and int(num) >= 100:
-            num = ''
-        is_practice = 'practice' in rel_folder or 'practice' in fn_lower
-        if num:
-            title = f"NCERT Practice Sample Paper {num} (SQP)" if is_practice else f"NCERT Sample Question Paper {num} (SQP)"
-            code = f"SQP-{int(num):02d}"
-            order = int(num) * 10 + 1
-        else:
-            title = "NCERT Practice Sample Paper (SQP)" if is_practice else "NCERT Sample Question Paper 2026-27 (SQP)"
-            code = "SQP-2026-27" if ('2026' in fn_lower or '2026' in rel_folder) else "QUESTION PAPER"
-            order = 1
-
-        return {
-
-            'name': filename,
-
-            'path': f'assets/pdfs/{rel_folder}/{filename}',
-
-            'title': title,
-
-            'code': code,
-
-            'badge': 'Practice Paper' if is_practice else 'Sample Paper',
-
-            'type': 'test',
-
-            'size': format_size(sz),
-
-            'order': order
-
         }
 
         

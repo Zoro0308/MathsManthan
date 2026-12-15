@@ -83,6 +83,45 @@ def classify_pdf(filename, full_path, rel_folder):
             'order': order
         }
         
+    if any(k in fn_lower for k in ['sample', 'sqp', 'spq']) or 'sample-papers' in rel_folder:
+        is_sol = any(k in fn_lower for k in ['solution', 'sol', 'ans', 'key', 'marking', 'ms'])
+        is_practice = 'practice' in rel_folder or 'practice' in fn_lower
+        ym = re.search(r'(20\d{2})[-_](\d{2})', fn_lower)
+        if not ym and ('sample-papers/official' in rel_folder):
+            session = '2026-27'
+            start_year = 2026
+        elif ym:
+            session = f"{ym.group(1)}-{ym.group(2)}"
+            start_year = int(ym.group(1))
+        else:
+            session = ''
+            start_year = 0
+
+        if session:
+            base_order = (3000 - start_year) * 10
+            if is_sol:
+                title = f"Practice Sample Paper {session} — Solutions" if is_practice else f"CBSE Sample Paper {session} — Marking Scheme & Solutions"
+                code = f"SQP-{session}-SOL"
+                badge = "Marking Scheme"
+                order = base_order + 2
+                item_type = 'solution'
+            else:
+                title = f"NCERT Practice Sample Paper {session} (SQP)" if is_practice else f"CBSE Sample Question Paper {session} (Standard)"
+                code = f"SQP-{session}"
+                badge = 'Practice Paper' if is_practice else 'Sample Paper'
+                order = base_order + 1
+                item_type = 'test'
+            return {
+                'name': filename,
+                'path': f'assets/pdfs/{rel_folder}/{filename}',
+                'title': title,
+                'code': code,
+                'badge': badge,
+                'type': item_type,
+                'size': format_size(sz),
+                'order': order
+            }
+
     if any(k in fn_lower for k in ['solution', 'sol', 'ans', 'key', 'marking']):
         m = re.search(r'test[-_\s]*(\d+)', fn_lower)
         num = m.group(1) if m else ''
