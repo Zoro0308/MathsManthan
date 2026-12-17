@@ -783,6 +783,304 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================================================
   // Class 10: In-Page NCERT Sample Papers View Switcher & Drilldown Engine
   // ==========================================================================
+  // ==================== CLASS 10 IMPORTANT QUESTIONS & REVISION SHEETS (GOOGLE DRIVE) ====================
+  const CLASS10_IMP_CHAPTERS = [
+    {
+      slug: 'linear-equations',
+      code: 'CH-03',
+      title: 'Linear Equations in Two Variables',
+      desc: 'Important board exam revision sheets and step-by-step solutions for Pair of Linear Equations in Two Variables.',
+      files: [
+        { id: '1aHDMdCf-oFj8MtkNmLTCTgqFTF84ZsHI', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '373.4 KB' },
+        { id: '14oQaIpr_MJ4UkdNXvIjluTnjEySCElaR', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '509.8 KB' },
+        { id: '1P3GaqGyn4SGUp7-oNjVBocQ9bIlWyPzM', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '338.3 KB' },
+        { id: '1Meb2qNKPW4yGCB6YdziOvUXRGV1OeSGW', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '455.7 KB' },
+        { id: '1lL_0nvuguwsAHgC4uFDwYjq6Jbs-ypZQ', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '440.7 KB' },
+        { id: '1zhArsRxyY_IY47j1eVFEx22rsHG9k2Kr', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '484.4 KB' }
+      ]
+    },
+    {
+      slug: 'quadratic-equations',
+      code: 'CH-04',
+      title: 'Quadratic Equations',
+      desc: 'Important board exam revision sheets and step-by-step solutions for Quadratic Equations.',
+      files: [
+        { id: '1tevNpWaQEaamJjRBCYIP4sGzVfL2nFzj', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '338.5 KB' },
+        { id: '1SqPG5sAher5f8W3ebyl5kr9H2Kbn2oKW', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '455.1 KB' },
+        { id: '1LwyCztzimo9XAAlkMgn-VyiIgXd0NC_R', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '377.7 KB' },
+        { id: '1L45wTIxJ0mNY4RHjZtkAIDyE5YCO5Iao', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '476.9 KB' },
+        { id: '1VZIzlnPGoGkgzLz2Ed0fmxZbZ7QNWT3D', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '355.7 KB' },
+        { id: '1Czuor3zbbPCorRjOpGoh6CC3rjEXWKnd', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '456.7 KB' },
+        { id: '1tXnapqywzJrlzwU8MyPgtNhrTwo-3Xom', title: 'Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '435.9 KB' },
+        { id: '1aVgkP4EPg2VDvRcTCL_9Zyp4YHFysoaR', title: 'Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '486.6 KB' }
+      ]
+    },
+    {
+      slug: 'arithmetic-progressions',
+      code: 'CH-05',
+      title: 'Arithmetic Progressions (A.P.)',
+      desc: 'Important board exam revision sheets and step-by-step solutions for Arithmetic Progressions.',
+      files: [
+        { id: '1Aa33Q4W6LJQ6T6inaGm6xE7k169h7fmc', title: 'AP Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '342.4 KB' },
+        { id: '1JWeIHsyMGHHhy3KTQeLbqhr-hpKguyz9', title: 'AP Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '467.2 KB' },
+        { id: '1EjLP1bOB1SWbAPmdgtJePq2lZ_pH0Ocz', title: 'AP Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '367.4 KB' },
+        { id: '1tlzo6tg5lRDqKbYqp2eNdjfGh70RnG8f', title: 'AP Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '483.4 KB' },
+        { id: '1Y6NoG41lBk1qrNdsF_eDMqJ3A02KorRd', title: 'AP Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '357.7 KB' },
+        { id: '1pKxz0DS3a1XEZMQASmEUj9KdTMwIdvhG', title: 'AP Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '521.1 KB' },
+        { id: '143n1I3yMJK-ZnSsafNEu8w1zHXIZETQ3', title: 'AP Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '378.1 KB' },
+        { id: '1WJcAk9-5q89V5BfYf7eDxFEZRIpIgBaM', title: 'AP Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '453.3 KB' }
+      ]
+    },
+    {
+      slug: 'triangles',
+      code: 'CH-06',
+      title: 'Triangles',
+      desc: 'Important board exam revision sheets, solutions, and formula sheet for Triangles.',
+      files: [
+        { id: '1PzGnO_-SW0VyPYY2sBoDL2Tpb8N3Ke2M', title: 'Triangles Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '326.8 KB' },
+        { id: '1D6B1KnTVeAijcbuFFOZ5AFyHsIIU_bG5', title: 'Triangles Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '316.4 KB' },
+        { id: '1I7tcUYBnrxzX__Td2Dp6siyUCjOoKASA', title: 'Triangles Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '366.9 KB' },
+        { id: '1Z5bh6Yi4mvI-KN4yK7CvIpqerS1dzqaK', title: 'Triangles Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '334.8 KB' },
+        { id: '1j0FCV7C7WxZM7hfIpUKwKbBbnNC9_Cjr', title: 'Triangles Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '362.2 KB' },
+        { id: '122QyYvhKgQsmn5qIOLreI1Ho3J0vfT7J', title: 'Triangles Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '321.9 KB' },
+        { id: '1fTsGeJaUM4jsuKmJa0_WHNFCD4qoFvcf', title: 'Triangles Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '353.6 KB' },
+        { id: '1-t6R_ZjFp0Gu36F_tvUIIqbGoN3wl6Wh', title: 'Triangles Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '336.7 KB' },
+        { id: '1efxWod9Z4tjvxA-Zbz9Su54ED5DcahI8', title: 'Triangles Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '405.3 KB' }
+      ]
+    },
+    {
+      slug: 'coordinate-geometry',
+      code: 'CH-07',
+      title: 'Coordinate Geometry',
+      desc: 'Important board exam day-wise revision sheets, solutions, and formula sheet for Coordinate Geometry.',
+      files: [
+        { id: '1gqf6PCdtATT2FX-J8uq91uFUZ4s3T7Da', title: 'Coordinate Geometry Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '422.6 KB' },
+        { id: '1EipjP82JUQTj47TpFikveK0vuAjwDjP-', title: 'Day 1 Revision Sheet', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '358.5 KB' },
+        { id: '1i73rtPl7Tng_ZZSEyTD01V1q1ylwTYVm', title: 'Day 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '394.6 KB' },
+        { id: '1MLvLLysg-vlzKBf37p5KOyMZTgRfKVEX', title: 'Day 2 Revision Sheet', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '359.2 KB' },
+        { id: '1gPuTLWa-JPuQQZeHtVhDTTlbwn62EfJ6', title: 'Day 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '398.7 KB' },
+        { id: '1M5oQlq1VXy6E2m1kDQAaFLvSWiL3WXew', title: 'Day 3 Revision Sheet', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '347.9 KB' },
+        { id: '1pAUN0A8cE2Oi7m8-mXt8gqG0Fya5c5WK', title: 'Day 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '440.4 KB' },
+        { id: '1UEfI36ee5xDT7DKwpUhJkrX5U6NzbO0_', title: 'Day 4 Revision Sheet', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '406.8 KB' },
+        { id: '1-nTPmmxC7ikkPC9HW1PPwyzdXsLyt0jH', title: 'Day 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '380.0 KB' }
+      ]
+    },
+    {
+      slug: 'introduction-to-trigonometry',
+      code: 'CH-08',
+      title: 'Introduction to Trigonometry',
+      desc: 'Important board exam revision sheets, solutions, and formula sheet for Introduction to Trigonometry.',
+      files: [
+        { id: '1bA-u2My6he5tPVhdT4gsQnHU1LRKubTM', title: 'Trigonometry Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '356.8 KB' },
+        { id: '1hPlltY-n6w1PxxbxhNxWnPe3zBfoG8Ht', title: 'Trigonometry Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '362.4 KB' },
+        { id: '1JP2A3CIx0ZbjY15G9FX5OtLjJ-eMynwH', title: 'Trigonometry Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '428.7 KB' },
+        { id: '1XbloS259AEtz67r3A3RG6PbsdNBlJwkJ', title: 'Trigonometry Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '383.2 KB' },
+        { id: '1hbgPWBC2kopehQx3WB2aw6-UTh8Mn4bB', title: 'Trigonometry Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '456.1 KB' },
+        { id: '14cQRKW1vnuc9zAQHNR89HbhWJcLfc9CX', title: 'Trigonometry Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '367.3 KB' },
+        { id: '1zECSdojhWe2ugmaf1WXyLrj6IE24ayhZ', title: 'Trigonometry Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '446.0 KB' },
+        { id: '1LWYgsH0dsczkisT8ziTUji1LYPlQgWwy', title: 'Trigonometry Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '400.2 KB' },
+        { id: '1VfkQBFk76hkT-NfYmKEix3EV5bcPRhWU', title: 'Trigonometry Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '408.9 KB' }
+      ]
+    },
+    {
+      slug: 'circles',
+      code: 'CH-10',
+      title: 'Circles',
+      desc: 'Important board exam revision sheets and step-by-step solutions for Circles.',
+      files: [
+        { id: '1VKdQt6F8zacKGBVyzvcIaFABPP_R8d9Z', title: 'Circles Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '379.2 KB' },
+        { id: '1YsyoRmSpBAfPnBjthKH1R7JKASa9XEGi', title: 'Circles Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '511.5 KB' },
+        { id: '1nPJmau9L7tpwBIBmwSFjLiqoC-IefcEv', title: 'Circles Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '380.7 KB' },
+        { id: '19pr9NPzLQjQpjLaI_trVJ7eFw8KYAgbu', title: 'Circles Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '498.0 KB' },
+        { id: '1k5gY-lgwXXcuo3gYn9dsiWOIBebcs59p', title: 'Circles Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '394.1 KB' },
+        { id: '1ygiCy8Ixl4GpLYCyjmZCq0WPX3ScWLp4', title: 'Circles Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '490.6 KB' }
+      ]
+    },
+    {
+      slug: 'statistics',
+      code: 'CH-13',
+      title: 'Statistics',
+      desc: 'Important board exam revision sheets, solutions, and formula sheet for Statistics.',
+      files: [
+        { id: '1kwUe9QKh5SsLpYHNNWdDWn3a7mWBm6Po', title: 'Statistics Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '374.7 KB' },
+        { id: '1yqMV9kiX7KXIAyR8nFUm-I-Jk6yB-Lz4', title: 'Statistics Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '336.1 KB' },
+        { id: '1WyNp6k92idzYdpZ9G_pJt1og6DB6ZhrQ', title: 'Statistics Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '402.0 KB' },
+        { id: '1fuzk4ntnoWalWfS3WvWRXY-uHMCEhMSR', title: 'Statistics Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '343.0 KB' },
+        { id: '18cpImpg1cq0oRb0qKAi5gFHtGcNaPg1e', title: 'Statistics Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '379.9 KB' },
+        { id: '1WKgM-kAd5NdBQSqiF04HL6V-n4DH1sHs', title: 'Statistics Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '341.5 KB' },
+        { id: '1oqb1mf50Ktyey4135cYLzbGCdBFc2STc', title: 'Statistics Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '383.9 KB' }
+      ]
+    }
+  ];
+
+  const class10ImpQuestionsSection = document.getElementById('class10ImpQuestionsSection');
+  let isClass10ImpQuestionsOpen = false;
+  let activeImpChapterSlug = null;
+
+  function renderImpQuestionsHub() {
+    const grid = document.getElementById('impQuestionsGrid');
+    if (!grid) return;
+    grid.innerHTML = CLASS10_IMP_CHAPTERS.map(ch => `
+      <div class="resource-card has-imp-chapter-drilldown" data-imp-chapter="${ch.slug}" style="cursor: pointer;">
+        <div>
+          <div class="resource-meta">
+            <span class="resource-code">${ch.code}</span>
+            <span class="resource-badge badge-standard">${ch.files.length} PDFs</span>
+          </div>
+          <h3 class="resource-title">${ch.title}</h3>
+          <p class="resource-desc">${ch.desc}</p>
+        </div>
+        <div class="resource-footer">
+          <span class="resource-stats">${ch.files.length} Files</span>
+          <button type="button" class="btn-open-dir btn-open-imp-chapter" data-imp-chapter="${ch.slug}" title="Open ${ch.title}">
+            <span>📂 Open Sheets &rarr;</span>
+          </button>
+        </div>
+      </div>
+    `).join('');
+
+    grid.querySelectorAll('.has-imp-chapter-drilldown').forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
+        e.preventDefault();
+        openImpChapterDrilldown(card.getAttribute('data-imp-chapter'), true);
+      });
+    });
+  }
+
+  function openClass10ImpQuestions(pushHistory = true) {
+    if (!class10OverviewSection || !class10ImpQuestionsSection) return;
+    if (typeof closeAllClass10SubViews === 'function') closeAllClass10SubViews();
+
+    isClass10ImpQuestionsOpen = true;
+    class10OverviewSection.style.display = 'none';
+    class10ImpQuestionsSection.style.display = 'block';
+
+    const hubView = document.getElementById('impQuestionsHubView');
+    const drilldownView = document.getElementById('impQuestionsDrilldownView');
+    if (hubView) hubView.style.display = 'block';
+    if (drilldownView) drilldownView.style.display = 'none';
+    activeImpChapterSlug = null;
+
+    renderImpQuestionsHub();
+
+    const btnBack = document.getElementById('btnBackFromClass10Imp');
+    if (btnBack) btnBack.onclick = () => closeClass10ImpQuestions();
+    const crumbHome = document.getElementById('crumbClass10HomeFromImp');
+    if (crumbHome) crumbHome.onclick = (e) => { e.preventDefault(); closeClass10ImpQuestions(); };
+
+    if (pushHistory) {
+      history.pushState({ view: 'class10-imp-questions' }, '', '#imp-questions');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function closeClass10ImpQuestions(pushHistory = true) {
+    if (!class10OverviewSection || !class10ImpQuestionsSection) return;
+    isClass10ImpQuestionsOpen = false;
+    activeImpChapterSlug = null;
+    class10ImpQuestionsSection.style.display = 'none';
+    class10OverviewSection.style.display = 'block';
+    if (pushHistory) {
+      history.pushState({ view: 'class10-overview' }, '', 'class-10.html');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function openImpChapterDrilldown(slug, pushHistory = true) {
+    const ch = CLASS10_IMP_CHAPTERS.find(c => c.slug === slug);
+    if (!ch) return;
+    activeImpChapterSlug = slug;
+
+    const hubView = document.getElementById('impQuestionsHubView');
+    const drilldownView = document.getElementById('impQuestionsDrilldownView');
+    if (!drilldownView) return;
+    if (hubView) hubView.style.display = 'none';
+    drilldownView.style.display = 'block';
+
+    const currentViewMode = localStorage.getItem('mm_view_mode') || 'extra-large';
+
+    drilldownView.innerHTML = `
+      <div class="chapter-drilldown-header">
+        <button type="button" class="btn-back-chapters" id="btnBackFromImpDrilldown" title="Return to Chapters">
+          <span>&larr;</span> Back to Important Questions
+        </button>
+        <div class="drilldown-breadcrumbs">
+          <a href="index.html">Home</a> &gt;
+          <a href="class-10.html" id="crumbClass10HomeFromImpDrilldown">Class 10</a> &gt;
+          <span style="cursor: pointer; text-decoration: underline;" id="crumbImpHub">Important Questions</span> &gt;
+          <span class="active-crumb">${ch.title}</span>
+        </div>
+      </div>
+
+      <div class="drilldown-toolbar-bar">
+        <div class="drilldown-status-info">
+          <span>Available Documents: <strong>${ch.files.length}</strong> PDF files</span>
+        </div>
+        <div class="view-mode-selector-wrap">
+          <button type="button" class="view-mode-btn ${currentViewMode === 'extra-large' ? 'active' : ''}" data-view-mode="extra-large" title="Extra large icons">
+            <span>⬜</span> Extra Large
+          </button>
+          <button type="button" class="view-mode-btn ${currentViewMode === 'large' ? 'active' : ''}" data-view-mode="large" title="Large icons">
+            <span>🔲</span> Large
+          </button>
+          <button type="button" class="view-mode-btn ${currentViewMode === 'content' ? 'active' : ''}" data-view-mode="content" title="Content row view">
+            <span>☰</span> Content
+          </button>
+        </div>
+      </div>
+
+      <div class="resources-grid chapter-tests-grid view-${currentViewMode}" id="impChapterFilesGrid">
+        ${ch.files.map(it => {
+          const viewUrl = `https://drive.google.com/file/d/${it.id}/view`;
+          const dlUrl = `https://drive.google.com/uc?export=download&id=${it.id}`;
+          return `
+            <div class="resource-card chapter-paper-card ${it.type}-card">
+              <div>
+                <div class="resource-meta">
+                  <span class="resource-code">${it.code}</span>
+                  <span class="resource-badge badge-${it.type === 'solution' ? 'solution' : 'standard'}">${it.badge}</span>
+                </div>
+                <h3 class="resource-title">${it.title}</h3>
+              </div>
+              <div class="resource-footer">
+                <span class="resource-stats">${it.size} • PDF</span>
+                <div class="pdf-toggle-box">
+                  <a href="${viewUrl}" target="_blank" rel="noopener noreferrer" class="pdf-toggle-btn btn-view" title="View PDF on Google Drive">View PDF</a>
+                  <span class="pdf-toggle-divider"></span>
+                  <a href="${dlUrl}" target="_blank" rel="noopener noreferrer" class="pdf-toggle-btn btn-download" title="Download PDF">Download</a>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+    `;
+
+    drilldownView.querySelector('#btnBackFromImpDrilldown').onclick = () => closeImpChapterDrilldown();
+    const crumbHub = drilldownView.querySelector('#crumbImpHub');
+    if (crumbHub) crumbHub.onclick = () => closeImpChapterDrilldown();
+    const crumbHome = drilldownView.querySelector('#crumbClass10HomeFromImpDrilldown');
+    if (crumbHome) crumbHome.onclick = (e) => { e.preventDefault(); closeClass10ImpQuestions(); };
+
+    if (pushHistory) {
+      history.pushState({ view: 'imp-chapter-drilldown', slug }, '', `#imp-questions/${slug}`);
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function closeImpChapterDrilldown(pushHistory = true) {
+    activeImpChapterSlug = null;
+    const hubView = document.getElementById('impQuestionsHubView');
+    const drilldownView = document.getElementById('impQuestionsDrilldownView');
+    if (drilldownView) drilldownView.style.display = 'none';
+    if (hubView) hubView.style.display = 'block';
+    if (pushHistory) {
+      history.pushState({ view: 'class10-imp-questions' }, '', '#imp-questions');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   const class10SamplePapersSection = document.getElementById('class10SamplePapersSection');
   const btnBackFromSamplesToOverview = document.getElementById('btnBackFromSamplesToOverview');
   const crumbClass10HomeFromSamples = document.getElementById('crumbClass10HomeFromSamples');
@@ -1468,6 +1766,15 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
+    // 2B. Important Questions hub trigger (Class 10 Overview card)
+    const impTrigger = e.target.closest('#btnOpenClass10Imp, #cardOpenImpQuestions, .btn-open-class10-imp, .has-imp-drilldown');
+    if (impTrigger) {
+      e.preventDefault();
+      e.stopPropagation();
+      openClass10ImpQuestions();
+      return;
+    }
+
     // 2. Sample Papers hub trigger (Class 10 Overview card)
     const sampleTrigger = e.target.closest('#btnOpenClass10Samples, #cardOpenSamplePapers, .btn-open-class10-samples, .has-sample-drilldown');
     if (sampleTrigger) {
@@ -1508,7 +1815,16 @@ document.addEventListener('DOMContentLoaded', () => {
   function checkUrlHashForClassChapters() {
     if (!activeClassConfig) return;
     const hash = window.location.hash.replace('#', '').trim();
-    if (hash.startsWith('sample-papers/')) {
+    if (hash.startsWith('imp-questions/')) {
+      const sub = hash.replace('imp-questions/', '');
+      openClass10ImpQuestions(false);
+      openImpChapterDrilldown(sub, false);
+    } else if (hash === 'imp-questions') {
+      if (activeImpChapterSlug) closeImpChapterDrilldown(false);
+      openClass10ImpQuestions(false);
+    } else if (isClass10ImpQuestionsOpen && !hash.startsWith('imp-questions')) {
+      closeClass10ImpQuestions(false);
+    } else if (hash.startsWith('sample-papers/')) {
       const sub = hash.replace('sample-papers/', '');
       openClass10SamplePapers(false);
       const targetCard = document.querySelector(`.resource-card[data-folder$="${sub}"]`);

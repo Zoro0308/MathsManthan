@@ -308,8 +308,8 @@
             </div>
           </div>
 
-          <!-- Card 3: Top 50 Most Repeated Board Exam Questions -->
-          <div class="resource-card" data-category="pyq">
+          <!-- Card 3: Most Important and Repeated Board Exam Questions -->
+          <div class="resource-card has-imp-drilldown" data-category="pyq" id="cardOpenImpQuestions" style="cursor: pointer;">
             <div>
               <div class="resource-meta">
                 <span class="resource-code">TOP-50-PYQ</span>
@@ -321,11 +321,11 @@
               </p>
             </div>
             <div class="resource-footer">
-              <span class="resource-stats">80 Marks Full Paper</span>
-              <div class="pdf-toggle-box">
-                <a href="assets/pdfs/class-10/pyq/class10-board-pyq-top50.pdf" target="_blank" class="pdf-toggle-btn btn-view" title="View PDF in browser without downloading">View PDF</a>
-                <span class="pdf-toggle-divider"></span>
-                <a href="assets/pdfs/class-10/pyq/class10-board-pyq-top50.pdf" download class="pdf-toggle-btn btn-download" title="Download to device">Download</a>
+              <span class="resource-stats">8 Chapters • 62 PDFs</span>
+              <div class="card-btn-group">
+                <button type="button" class="btn-open-dir btn-open-class10-imp" id="btnOpenClass10Imp" title="Open Important Questions">
+                  <span>📂 Imp. Questions &rarr;</span>
+                </button>
               </div>
             </div>
           </div>
@@ -449,6 +449,46 @@
 
       <!-- SUB-VIEW 3B: In-Page Drilldown Container (Isolated: replaces Hub View completely when open) -->
       <div id="samplePaperDrilldownView" class="chapter-tests-view-container container" style="display: none; padding-top: 1rem; margin-bottom: 3.5rem;"></div>
+    </div>
+
+    <!-- ==================== VIEW 3C: CLASS 10 IMPORTANT QUESTIONS & REVISION SHEETS ==================== -->
+    <div id="class10ImpQuestionsSection" style="display: none;">
+      <div id="impQuestionsHubView">
+        <section class="container chapter-nav-container" style="padding-top: 1rem; margin-bottom: 1rem;">
+          <div class="chapter-drilldown-header" style="margin-bottom: 0.5rem;">
+            <button type="button" class="btn-back-chapters" id="btnBackFromClass10Imp" title="Return to Class 10 Overview">
+              <span>&larr;</span> Back to Class 10 Overview
+            </button>
+            <div class="drilldown-breadcrumbs">
+              <a href="index.html">Home</a> &gt; 
+              <a href="class-10.html" id="crumbClass10HomeFromImp">Class 10</a> &gt; 
+              <span class="active-crumb">Important Questions &amp; Revision Sheets</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="container" style="margin-bottom: 1rem;">
+          <div class="view-mode-bar">
+            <div class="view-mode-selector-wrap">
+              <button type="button" class="view-mode-btn" data-view-mode="extra-large" title="Extra large icons">
+                <span>⬜</span> Extra Large
+              </button>
+              <button type="button" class="view-mode-btn" data-view-mode="large" title="Large icons">
+                <span>🔲</span> Large
+              </button>
+              <button type="button" class="view-mode-btn" data-view-mode="content" title="Content row view">
+                <span>☰</span> Content
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="container" style="margin-bottom: 3.5rem;">
+          <div class="resources-grid" id="impQuestionsGrid"></div>
+        </section>
+      </div>
+
+      <div id="impQuestionsDrilldownView" class="chapter-tests-view-container container" style="display: none; padding-top: 1rem; margin-bottom: 3.5rem;"></div>
     </div>
 
     <!-- ==================== VIEW 2: CHAPTER-WISE TEST PAPERS IN-PAGE GRID ==================== -->
