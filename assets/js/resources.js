@@ -786,6 +786,34 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==================== CLASS 10 IMPORTANT QUESTIONS & REVISION SHEETS (GOOGLE DRIVE) ====================
   const CLASS10_IMP_CHAPTERS = [
     {
+      slug: 'real-numbers',
+      code: 'CH-01',
+      title: 'Real Numbers',
+      desc: 'Important board exam revision sheets, solutions, formula sheet, and mini mock for Real Numbers.',
+      files: [
+        { id: '1aYKT21BttQ9ztc2zMSwhpW7EFSsYMuH1', title: 'Real Numbers Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '385.3 KB' },
+        { id: '1XZfwQ5qyTXEeJDlQq859SB479ZoMLhdN', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '313.3 KB' },
+        { id: '1pVABxkhZwQPJePWJFnsvj9dlNMtxmCCe', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '391.3 KB' },
+        { id: '1dVhDYgUa8T0it2soR-sIQ-_D7ZRAI1yK', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '377.5 KB' },
+        { id: '1llBE3ii5MvrZtr4PdBI2ho99yuUkfzrc', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '386.5 KB' },
+        { id: '1SWLTsa67UnzRbjHG4FUhUGWqDgvOYCFE', title: 'Real Numbers Mini Mock', code: 'MOCK', badge: 'Mini Mock', type: 'test', size: '352.0 KB' }
+      ]
+    },
+    {
+      slug: 'polynomials',
+      code: 'CH-02',
+      title: 'Polynomials',
+      desc: 'Important board exam day-wise revision sheets, solutions, formula sheet, and mini mock for Polynomials.',
+      files: [
+        { id: '1D5O3BF_An8BJc889ONxSz0U9iTBa3Ezn', title: 'Polynomials Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '417.9 KB' },
+        { id: '1JMgnU5Dn45x4TuCJRLA5YLDOSpO5mHq8', title: 'Day 1 Revision Sheet', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '361.1 KB' },
+        { id: '1hDAy7yJle86DOb29PWH_WAme6L0hv53M', title: 'Day 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '420.3 KB' },
+        { id: '15DVjQs3WNMqywmKi-EM2IdjI9o6ZJN6X', title: 'Day 2 Revision Sheet', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '414.6 KB' },
+        { id: '1cRzyxEKelFR-kcpPwlhFE6P01WNWWpgA', title: 'Day 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '415.7 KB' },
+        { id: '1dGZKv69tEnElkZkmLl4pnoUBripHuJfb', title: 'Polynomials Mini Mock', code: 'MOCK', badge: 'Mini Mock', type: 'test', size: '355.2 KB' }
+      ]
+    },
+    {
       slug: 'linear-equations',
       code: 'CH-03',
       title: 'Linear Equations in Two Variables',
