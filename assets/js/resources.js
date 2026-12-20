@@ -911,6 +911,21 @@ document.addEventListener('DOMContentLoaded', () => {
       ]
     },
     {
+      slug: 'some-applications-of-trigonometry',
+      code: 'CH-09',
+      title: 'Some Applications of Trigonometry',
+      desc: 'Important board exam revision sheets, solutions, and formula sheet for Some Applications of Trigonometry.',
+      files: [
+        { id: '1JDlnOiPZnzMzPxgqJ0D4uaeh2o7zABPf', title: 'Applications of Trigonometry Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '394.5 KB' },
+        { id: '13Z-rSouxz6W3jEkivyE15NwGMwgGSBDo', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '349.1 KB' },
+        { id: '1Ub9H-Xzl7heYkLdzAAqXhHynUKPikGh9', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '437.1 KB' },
+        { id: '1FSenP8Z0AuVYIGtWqXnga5-hC68BRt-U', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '316.0 KB' },
+        { id: '1OdC401yqJCjO7wTJsxasu5wlE5RGaEXL', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '443.6 KB' },
+        { id: '1fmkRAXTngMpZGlzoVcApmFCS2Vr9K4tb', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '423.3 KB' },
+        { id: '1m6QxawUjUk53GBL2BmSsIUJmzSR5aePx', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '499.7 KB' }
+      ]
+    },
+    {
       slug: 'circles',
       code: 'CH-10',
       title: 'Circles',
@@ -922,6 +937,21 @@ document.addEventListener('DOMContentLoaded', () => {
         { id: '19pr9NPzLQjQpjLaI_trVJ7eFw8KYAgbu', title: 'Circles Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '498.0 KB' },
         { id: '1k5gY-lgwXXcuo3gYn9dsiWOIBebcs59p', title: 'Circles Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '394.1 KB' },
         { id: '1ygiCy8Ixl4GpLYCyjmZCq0WPX3ScWLp4', title: 'Circles Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '490.6 KB' }
+      ]
+    },
+    {
+      slug: 'surface-areas-and-volumes',
+      code: 'CH-12',
+      title: 'Surface Areas and Volumes',
+      desc: 'Important board exam revision sheets, solutions, and formula sheet for Surface Areas and Volumes.',
+      files: [
+        { id: '1WIUJNi4SaUDzfYn9McbkEf_PESzSJ-nd', title: 'Surface Areas & Volumes Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '418.3 KB' },
+        { id: '1vIiBNdloj-8z5u33YXW2xotLRDoIfpoM', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '353.0 KB' },
+        { id: '1a2Dwd4GolPLApdCs5FTmEdg4N2RKtBda', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '445.5 KB' },
+        { id: '1MnB4GmuiA6lfeBca2oQ5WqrWBzx2Fe_k', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '341.6 KB' },
+        { id: '1-x-ikRY4s1IVrLVW6Xf5urqq5tu2SPM2', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '446.6 KB' },
+        { id: '1_4V9uzRttViEVuGOpM20V_3f-_TcJZRB', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '373.5 KB' },
+        { id: '1zzkVHArcuieJ35Vo6lCPi-lwMcnmWIny', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '471.2 KB' }
       ]
     },
     {
@@ -937,6 +967,19 @@ document.addEventListener('DOMContentLoaded', () => {
         { id: '18cpImpg1cq0oRb0qKAi5gFHtGcNaPg1e', title: 'Statistics Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '379.9 KB' },
         { id: '1WKgM-kAd5NdBQSqiF04HL6V-n4DH1sHs', title: 'Statistics Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '341.5 KB' },
         { id: '1oqb1mf50Ktyey4135cYLzbGCdBFc2STc', title: 'Statistics Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '383.9 KB' }
+      ]
+    },
+    {
+      slug: 'probability',
+      code: 'CH-14',
+      title: 'Probability',
+      desc: 'Important board exam revision sheets, solutions, and formula sheet for Probability.',
+      files: [
+        { id: '1a44uCyjr8Y4JxQEbZAmVBXolcVwt9Nss', title: 'Probability Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '355.9 KB' },
+        { id: '1YloIM9O6h3xDqJ5gUO6yyQonXWJMbErO', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '357.9 KB' },
+        { id: '106ZY2W6ngt3E43vXKAuzgKULcnb5qc5l', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '407.2 KB' },
+        { id: '1J1Qy8FRORR5NPlqXVYdYwQFuGhFpMBTg', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '427.8 KB' },
+        { id: '1tsOFmprdlapVo0BPSNsRgFCiI2B7q_St', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '418.9 KB' }
       ]
     }
   ];
