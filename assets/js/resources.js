@@ -805,12 +805,12 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Polynomials',
       desc: 'Important board exam day-wise revision sheets, solutions, formula sheet, and mini mock for Polynomials.',
       files: [
-        { id: '1D5O3BF_An8BJc889ONxSz0U9iTBa3Ezn', title: 'Polynomials Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '417.9 KB' },
-        { id: '1JMgnU5Dn45x4TuCJRLA5YLDOSpO5mHq8', title: 'Day 1 Revision Sheet', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '361.1 KB' },
-        { id: '1hDAy7yJle86DOb29PWH_WAme6L0hv53M', title: 'Day 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '420.3 KB' },
-        { id: '15DVjQs3WNMqywmKi-EM2IdjI9o6ZJN6X', title: 'Day 2 Revision Sheet', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '414.6 KB' },
-        { id: '1cRzyxEKelFR-kcpPwlhFE6P01WNWWpgA', title: 'Day 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '415.7 KB' },
-        { id: '1dGZKv69tEnElkZkmLl4pnoUBripHuJfb', title: 'Polynomials Mini Mock', code: 'MOCK', badge: 'Mini Mock', type: 'test', size: '355.2 KB' }
+        { id: '1_ZsKhRk19cvkwjLcGfIj-C7n_yS_BQ5r', title: 'Polynomials Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '400.5 KB' },
+        { id: '1ROEZZw4O32006_6x3MgMKKaT4fX6FMxe', title: 'Day 1 Revision Sheet', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '346.3 KB' },
+        { id: '1T8Ea2oWFELbv8nHrKxOdZKA7-H_4JCBN', title: 'Day 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '433.3 KB' },
+        { id: '1NP7T9IAC6SzDwsoXxRGUZCkWATAdnIAM', title: 'Day 2 Revision Sheet', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '399.0 KB' },
+        { id: '1-0f_hx8ikQKxtxwK6Y--sNmhHdsIgtoE', title: 'Day 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '416.4 KB' },
+        { id: '1MECv2-tIAv_UIefk9XAPh7BR3F1CRPaj', title: 'Polynomials Mini Mock', code: 'MOCK', badge: 'Mini Mock', type: 'test', size: '356.7 KB' }
       ]
     },
     {
@@ -819,12 +819,12 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Linear Equations in Two Variables',
       desc: 'Important board exam revision sheets and step-by-step solutions for Pair of Linear Equations in Two Variables.',
       files: [
-        { id: '1aHDMdCf-oFj8MtkNmLTCTgqFTF84ZsHI', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '373.4 KB' },
-        { id: '14oQaIpr_MJ4UkdNXvIjluTnjEySCElaR', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '509.8 KB' },
-        { id: '1P3GaqGyn4SGUp7-oNjVBocQ9bIlWyPzM', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '338.3 KB' },
-        { id: '1Meb2qNKPW4yGCB6YdziOvUXRGV1OeSGW', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '455.7 KB' },
-        { id: '1lL_0nvuguwsAHgC4uFDwYjq6Jbs-ypZQ', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '440.7 KB' },
-        { id: '1zhArsRxyY_IY47j1eVFEx22rsHG9k2Kr', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '484.4 KB' }
+        { id: '1IV3tiry3RN923TIGDTCH4FPtPmXEt8Nr', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '375.0 KB' },
+        { id: '1J2-9da7TzP9OqaimkinzaZMs2V17Egf0', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '531.2 KB' },
+        { id: '1GYQc_LAZTNho9mKzV_DFDtdmGMeEtDN0', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '343.3 KB' },
+        { id: '19hOKzL469f4aAOaLTF2kqkJZvtgtazlk', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '466.7 KB' },
+        { id: '1WtYc9ufCM9wJTCIcwObTmYtk1gaSVniR', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '442.0 KB' },
+        { id: '1PRg7K2VXIvvADR3PQkp1odBF05lggAuO', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '524.2 KB' }
       ]
     },
     {
@@ -833,14 +833,14 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Quadratic Equations',
       desc: 'Important board exam revision sheets and step-by-step solutions for Quadratic Equations.',
       files: [
-        { id: '1tevNpWaQEaamJjRBCYIP4sGzVfL2nFzj', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '338.5 KB' },
-        { id: '1SqPG5sAher5f8W3ebyl5kr9H2Kbn2oKW', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '455.1 KB' },
-        { id: '1LwyCztzimo9XAAlkMgn-VyiIgXd0NC_R', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '377.7 KB' },
-        { id: '1L45wTIxJ0mNY4RHjZtkAIDyE5YCO5Iao', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '476.9 KB' },
-        { id: '1VZIzlnPGoGkgzLz2Ed0fmxZbZ7QNWT3D', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '355.7 KB' },
-        { id: '1Czuor3zbbPCorRjOpGoh6CC3rjEXWKnd', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '456.7 KB' },
-        { id: '1tXnapqywzJrlzwU8MyPgtNhrTwo-3Xom', title: 'Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '435.9 KB' },
-        { id: '1aVgkP4EPg2VDvRcTCL_9Zyp4YHFysoaR', title: 'Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '486.6 KB' }
+        { id: '1MDqIXf2JLu-2hmZMbRJ1lYH7cghmxbwF', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '338.7 KB' },
+        { id: '1u1pXD4_AlWThaZw4st09l98rzi0JqOkm', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '573.4 KB' },
+        { id: '1o6Jo50sysRtLV0Y3poVPVSJtjxpRwMtg', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '375.4 KB' },
+        { id: '10uXWAQmmofQJZCapmRO7pTY_HQOCLi1-', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '586.8 KB' },
+        { id: '1k6AgiwkpegII2yV9LknOswVl7kO6OTDf', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '356.3 KB' },
+        { id: '12o8ASvwukmLy0UbL8pK-8McR_NTQmwui', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '568.4 KB' },
+        { id: '1pHmXG5gMjpi1mOx5A9haxNGSEZX3cmlz', title: 'Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '436.6 KB' },
+        { id: '1OZn0bNFGGkTzodybj0YSayrDqf6nw67D', title: 'Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '593.8 KB' }
       ]
     },
     {
@@ -849,14 +849,14 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Arithmetic Progressions (A.P.)',
       desc: 'Important board exam revision sheets and step-by-step solutions for Arithmetic Progressions.',
       files: [
-        { id: '1Aa33Q4W6LJQ6T6inaGm6xE7k169h7fmc', title: 'AP Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '342.4 KB' },
-        { id: '1JWeIHsyMGHHhy3KTQeLbqhr-hpKguyz9', title: 'AP Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '467.2 KB' },
-        { id: '1EjLP1bOB1SWbAPmdgtJePq2lZ_pH0Ocz', title: 'AP Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '367.4 KB' },
-        { id: '1tlzo6tg5lRDqKbYqp2eNdjfGh70RnG8f', title: 'AP Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '483.4 KB' },
-        { id: '1Y6NoG41lBk1qrNdsF_eDMqJ3A02KorRd', title: 'AP Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '357.7 KB' },
-        { id: '1pKxz0DS3a1XEZMQASmEUj9KdTMwIdvhG', title: 'AP Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '521.1 KB' },
-        { id: '143n1I3yMJK-ZnSsafNEu8w1zHXIZETQ3', title: 'AP Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '378.1 KB' },
-        { id: '1WJcAk9-5q89V5BfYf7eDxFEZRIpIgBaM', title: 'AP Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '453.3 KB' }
+        { id: '18t2kA0cf3255byFEAO06Pli3enDkZHoR', title: 'AP Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '342.8 KB' },
+        { id: '11aIzLLJBHqhe2FUXTbXPiq22IPvmqpze', title: 'AP Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '481.5 KB' },
+        { id: '1m6X4v-uiwjNsbINuTSdygenh8xLlC5wG', title: 'AP Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '367.2 KB' },
+        { id: '1B_w0qZxjaJ2Jyeo8bUYtaAooaRrLrvlZ', title: 'AP Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '490.3 KB' },
+        { id: '1v_BHOZlXl-L9NZ4YSF_TIftdOd2a925f', title: 'AP Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '358.2 KB' },
+        { id: '143l5MoSmSi_nP5k2XkUS7dEQPs1nYlfj', title: 'AP Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '510.3 KB' },
+        { id: '1VPdZgwOYDBzaGksEgrf_q8h2XpBzz-wU', title: 'AP Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '395.1 KB' },
+        { id: '1tnUfEcYY6G9UqxH3oQbKmBqZl65qShBp', title: 'AP Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '485.6 KB' }
       ]
     },
     {
@@ -865,15 +865,15 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Triangles',
       desc: 'Important board exam revision sheets, solutions, and formula sheet for Triangles.',
       files: [
-        { id: '1PzGnO_-SW0VyPYY2sBoDL2Tpb8N3Ke2M', title: 'Triangles Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '326.8 KB' },
-        { id: '1D6B1KnTVeAijcbuFFOZ5AFyHsIIU_bG5', title: 'Triangles Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '316.4 KB' },
-        { id: '1I7tcUYBnrxzX__Td2Dp6siyUCjOoKASA', title: 'Triangles Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '366.9 KB' },
-        { id: '1Z5bh6Yi4mvI-KN4yK7CvIpqerS1dzqaK', title: 'Triangles Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '334.8 KB' },
-        { id: '1j0FCV7C7WxZM7hfIpUKwKbBbnNC9_Cjr', title: 'Triangles Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '362.2 KB' },
-        { id: '122QyYvhKgQsmn5qIOLreI1Ho3J0vfT7J', title: 'Triangles Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '321.9 KB' },
-        { id: '1fTsGeJaUM4jsuKmJa0_WHNFCD4qoFvcf', title: 'Triangles Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '353.6 KB' },
-        { id: '1-t6R_ZjFp0Gu36F_tvUIIqbGoN3wl6Wh', title: 'Triangles Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '336.7 KB' },
-        { id: '1efxWod9Z4tjvxA-Zbz9Su54ED5DcahI8', title: 'Triangles Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '405.3 KB' }
+        { id: '1tg4JWDCCGxzXYPRHJ1J2S2J0QNPIgxpp', title: 'Triangles Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '326.8 KB' },
+        { id: '1gspY4SEh1lP-UDuxwOraKO-XnwWIFckM', title: 'Triangles Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '319.7 KB' },
+        { id: '1daUk0BsarsgRC90hKJ3xTAysdr7_kUJW', title: 'Triangles Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '385.8 KB' },
+        { id: '1gAxAks3vO6ehecx0AepeaFnFDvJ7at2X', title: 'Triangles Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '335.9 KB' },
+        { id: '1ZqSmWKlIaiA37XPNjkPr7lO6V8XyF-Xt', title: 'Triangles Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '382.2 KB' },
+        { id: '1XBNirOn4XvxoXXAK5g1VdFW3h5hxIBbm', title: 'Triangles Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '328.4 KB' },
+        { id: '17-WrzR7b7H1pqh7bzQcRJXBjQRKG69w7', title: 'Triangles Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '379.6 KB' },
+        { id: '1zC2NIuGop4IjrRT89yhVTuhedbb6J4_c', title: 'Triangles Revision Sheet 4', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '341.9 KB' },
+        { id: '18ZuitvqkYXOpCL6SxSyoPYDYWmvBBh0M', title: 'Triangles Revision Sheet 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '429.3 KB' }
       ]
     },
     {
@@ -882,15 +882,15 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Coordinate Geometry',
       desc: 'Important board exam day-wise revision sheets, solutions, and formula sheet for Coordinate Geometry.',
       files: [
-        { id: '1gqf6PCdtATT2FX-J8uq91uFUZ4s3T7Da', title: 'Coordinate Geometry Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '422.6 KB' },
-        { id: '1EipjP82JUQTj47TpFikveK0vuAjwDjP-', title: 'Day 1 Revision Sheet', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '358.5 KB' },
-        { id: '1i73rtPl7Tng_ZZSEyTD01V1q1ylwTYVm', title: 'Day 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '394.6 KB' },
-        { id: '1MLvLLysg-vlzKBf37p5KOyMZTgRfKVEX', title: 'Day 2 Revision Sheet', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '359.2 KB' },
-        { id: '1gPuTLWa-JPuQQZeHtVhDTTlbwn62EfJ6', title: 'Day 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '398.7 KB' },
-        { id: '1M5oQlq1VXy6E2m1kDQAaFLvSWiL3WXew', title: 'Day 3 Revision Sheet', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '347.9 KB' },
-        { id: '1pAUN0A8cE2Oi7m8-mXt8gqG0Fya5c5WK', title: 'Day 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '440.4 KB' },
-        { id: '1UEfI36ee5xDT7DKwpUhJkrX5U6NzbO0_', title: 'Day 4 Revision Sheet', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '406.8 KB' },
-        { id: '1-nTPmmxC7ikkPC9HW1PPwyzdXsLyt0jH', title: 'Day 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '380.0 KB' }
+        { id: '1sh-HHiXO1IqGVwAEKT7SGIq8TIu1xEch', title: 'Coordinate Geometry Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '403.9 KB' },
+        { id: '1jqLnH8LFqo0C3SRU_PYY3Ht4QEtiuKTW', title: 'Day 1 Revision Sheet', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '345.0 KB' },
+        { id: '1OR2fLnwTAwCyKHTmFZBCzY4QPMiOdTkk', title: 'Day 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '440.8 KB' },
+        { id: '1Q4IZsLSHYRz3NXUW7uVNmE2lthP9PGaM', title: 'Day 2 Revision Sheet', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '362.9 KB' },
+        { id: '1wclCvDU1dlaEdCaFowA5iMlIY_EpgNr5', title: 'Day 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '452.9 KB' },
+        { id: '10qn--kPHnrXZw6v68oYlWO8OZw7m-q_J', title: 'Day 3 Revision Sheet', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '349.9 KB' },
+        { id: '1JVH-lru7vI4RTTY4EdfEjoiT_jzZnScF', title: 'Day 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '468.6 KB' },
+        { id: '1-6c8NVNulChGXSK4NFSuXxPQJBTt4GWF', title: 'Day 4 Revision Sheet', code: 'IMP-04', badge: 'Revision Sheet', type: 'test', size: '417.4 KB' },
+        { id: '1Uj_GgrMqfrQmIPIU_0cwLaFQ_a1_lErh', title: 'Day 4 — Solutions', code: 'IMP-04-SOL', badge: 'Solutions', type: 'solution', size: '462.2 KB' }
       ]
     },
     {
@@ -931,12 +931,27 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Circles',
       desc: 'Important board exam revision sheets and step-by-step solutions for Circles.',
       files: [
-        { id: '1VKdQt6F8zacKGBVyzvcIaFABPP_R8d9Z', title: 'Circles Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '379.2 KB' },
-        { id: '1YsyoRmSpBAfPnBjthKH1R7JKASa9XEGi', title: 'Circles Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '511.5 KB' },
-        { id: '1nPJmau9L7tpwBIBmwSFjLiqoC-IefcEv', title: 'Circles Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '380.7 KB' },
-        { id: '19pr9NPzLQjQpjLaI_trVJ7eFw8KYAgbu', title: 'Circles Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '498.0 KB' },
-        { id: '1k5gY-lgwXXcuo3gYn9dsiWOIBebcs59p', title: 'Circles Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '394.1 KB' },
-        { id: '1ygiCy8Ixl4GpLYCyjmZCq0WPX3ScWLp4', title: 'Circles Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '490.6 KB' }
+        { id: '1Zki7OAixRlCmoeD2t78Yyfi4HmJmSIg2', title: 'Circles Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '379.2 KB' },
+        { id: '1NyKkbVl_zfp14moDIbALeI9p0XU1XdM3', title: 'Circles Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '533.7 KB' },
+        { id: '1cNHuZ-Fqq-_uLvWbXeFBBcQ_4FDR7wKs', title: 'Circles Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '381.5 KB' },
+        { id: '1ZXUWgKSQE58sokaVjf9IgcFVLps2LTlC', title: 'Circles Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '516.4 KB' },
+        { id: '1oVSRpPS_AjEiqSANCUjgG3QbemEB_qIf', title: 'Circles Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '411.3 KB' },
+        { id: '1h6qarVPyNQ0giTy0eJrgQJVRiYuUt6cn', title: 'Circles Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '530.9 KB' }
+      ]
+    },
+    {
+      slug: 'areas-related-to-circles',
+      code: 'CH-11',
+      title: 'Areas Related to Circles',
+      desc: 'Important board exam revision sheets, solutions, and formula sheet for Areas Related to Circles.',
+      files: [
+        { id: '1vvzDHwKK2Ja4hPQ3dBlNVM8Boi5BVwCb', title: 'Areas Related to Circles Formula Sheet', code: 'FORMULA', badge: 'Formula Sheet', type: 'material', size: '526.7 KB' },
+        { id: '1k1KZV5TA8AslW8D8fGlFUk6sd2XWGk3X', title: 'Revision Sheet 1', code: 'IMP-01', badge: 'Revision Sheet', type: 'test', size: '345.9 KB' },
+        { id: '1v0jN5DZ6t1eizdrnn0Ved3mnDAesauLm', title: 'Revision Sheet 1 — Solutions', code: 'IMP-01-SOL', badge: 'Solutions', type: 'solution', size: '403.5 KB' },
+        { id: '1vV7Ftsqo3-jQO8maYuXB3WxGH53hxq7M', title: 'Revision Sheet 2', code: 'IMP-02', badge: 'Revision Sheet', type: 'test', size: '337.7 KB' },
+        { id: '1LAjq2YkHV0n9_B7faBT8zIdxsR-Ro1vM', title: 'Revision Sheet 2 — Solutions', code: 'IMP-02-SOL', badge: 'Solutions', type: 'solution', size: '431.4 KB' },
+        { id: '1eLgKQ9bwIwBKLMjBKfKIsOj3QSPOTiCZ', title: 'Revision Sheet 3', code: 'IMP-03', badge: 'Revision Sheet', type: 'test', size: '354.4 KB' },
+        { id: '1fW1zWhofrBSWT2PxCTaroZjx635Xgu3g', title: 'Revision Sheet 3 — Solutions', code: 'IMP-03-SOL', badge: 'Solutions', type: 'solution', size: '439.6 KB' }
       ]
     },
     {
