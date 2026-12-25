@@ -1631,20 +1631,20 @@ document.addEventListener('DOMContentLoaded', () => {
   let isClass9SolutionsOpen = false;
 
   const CLASS_9_GANITA_MANJARI_SOLUTIONS = [
-    { ch: 1, title: 'Orienting Yourself: The Use of Coordinates', fileId: '1IuWguEZZ-Gar-KfZckpwEdrzj5fCPjn7', size: '566 KB' },
-    { ch: 2, title: 'Introduction to Linear Polynomials', fileId: '1baAI0Ht5qEKtczrVu39WxjXmJgodBgJi', size: '585 KB' },
-    { ch: 3, title: 'The World of Numbers', fileId: '1gLx1mFjoC3JlJMVJVYUgdfNO9QBesDdK', size: '603 KB' },
-    { ch: 4, title: 'Exploring Algebraic Identities', fileId: '1A40wKyB4n3B1GLAUY3a1nvu1kAYyy9J6', size: '553 KB' },
-    { ch: 5, title: "I'm Up and Down, and Round and Round (Circles)", fileId: '1eZ0JQpiCYukIPq0pIQtlM9l4az8ixjNo', size: '648 KB' },
-    { ch: 6, title: 'Measuring Space: Perimeter and Area', fileId: '1EEp5L5ddVvOEfwXj8kdaNP6afpHHfxRc', size: '638 KB' },
-    { ch: 7, title: 'The Mathematics of Maybe: Introduction to Probability', fileId: '11YD1d9QkAoa3kvIweKll4SCCvXgYb3eH', size: '583 KB' },
-    { ch: 8, title: 'Predicting What Comes Next: Exploring Sequences', fileId: '1PjGLAWONwFo8fOzwum6T-1hL5uCQD881', size: '664 KB' },
-    { ch: 9, title: 'Propositions and Converses', fileId: '1WbMqBZCMLQsyzv6XIGzxHx6eNC5baftg', size: '528 KB' },
-    { ch: 10, title: 'How Quantities Combine: Understanding Data', fileId: '1koqI8A7IsLDbd9xYyM92MRTO2kQg8cCB', size: '2.7 MB' },
-    { ch: 11, title: 'The World of Algorithms', fileId: '1rvqTKTLh9cMKor5S0h_Hk_9nxbgmdz0J', size: '574 KB' },
-    { ch: 12, title: 'Quadrilaterals', fileId: '1j6W6kEmG1mNqqCiMHO8gg1nAgnGuap6k', size: '739 KB' },
-    { ch: 13, title: 'Two Variables, One Line', fileId: '1yjpU0cbyoWnzlmSKVleN9YSjx1lJa_mI', size: '929 KB' },
-    { ch: 14, title: 'Math of Space: Surface Area and Volume', fileId: '1cZZC_DZ0PfGKm9OGCxf-T5OMf7TO543C', size: '708 KB' }
+    { ch: 1, title: 'Orienting Yourself: The Use of Coordinates', fileId: '1-sCNxkzAzL5QI6YDFPUySJ_haEH7jQqU', size: '601 KB' },
+    { ch: 2, title: 'Introduction to Linear Polynomials', fileId: '1JyMMhHnNeaAGKjWGPJSugUe-7LJ6bVrl', size: '633 KB' },
+    { ch: 3, title: 'The World of Numbers', fileId: '1F9_d5Kl-TijX6oH84iXcQisckSnFSlVg', size: '602 KB' },
+    { ch: 4, title: 'Exploring Algebraic Identities', fileId: '10Y2baU-E2GZTM7cfl_P6sXY9L0ZvbmTg', size: '623 KB' },
+    { ch: 5, title: "I'm Up and Down, and Round and Round (Circles)", fileId: '1KS31zqjHNmnsGAay8gp-Ru39eeww-M38', size: '793 KB' },
+    { ch: 6, title: 'Measuring Space: Perimeter and Area', fileId: '1971CARJ4o5gmwMKwacWvS-m97N0sK7s4', size: '740 KB' },
+    { ch: 7, title: 'The Mathematics of Maybe: Introduction to Probability', fileId: '1AHbBqADDMSVFGTCG5aicdp9IaGRdO6tL', size: '651 KB' },
+    { ch: 8, title: 'Predicting What Comes Next: Exploring Sequences', fileId: '14-hEUnkzw2WaLwGMm6tu0zzrn3wb50E1', size: '808 KB' },
+    { ch: 9, title: 'Propositions and Converses', fileId: '1rGzK1n7sdG7Nt9FyPUoLBZAET3D4ObTU', size: '605 KB' },
+    { ch: 10, title: 'How Quantities Combine: Understanding Data', fileId: '1HZGmPceOEMjmv0S4uTZdjSQetvdXgFgW', size: '710 KB' },
+    { ch: 11, title: 'The World of Algorithms', fileId: '1AAXU7EsIyqrhaBLnKPk1y9w7vhiApdrv', size: '654 KB' },
+    { ch: 12, title: 'Quadrilaterals', fileId: '12uz9IdVPXOKXuAhB_mmGmFg1d1alADp5', size: '818 KB' },
+    { ch: 13, title: 'Two Variables, One Line', fileId: '1DYvz5CA2wTQyrwchOcs6hIZ7um-KGzcs', size: '785 KB' },
+    { ch: 14, title: 'Math of Space: Surface Area and Volume', fileId: '1vSh-7SIFNGR5m4FFsGf0ksR4KQP1pk1U', size: '715 KB' }
   ];
 
   function renderClass9SolutionsGrid() {
